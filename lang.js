@@ -1,0 +1,109 @@
+// EN / VI language switch.
+// English lives in the HTML; elements tagged data-i18n="key" get the Vietnamese
+// string below when VI is selected. The choice is remembered per browser.
+(function () {
+  var VI = {
+    'nav.inventory': 'Kho đồ',
+    'nav.quests': 'Nhật ký nhiệm vụ',
+    'nav.patch': 'Ghi chú cập nhật',
+    'nav.save': 'Lưu game',
+
+    'hero.status': 'Trạng thái: Sẵn sàng nhận việc',
+    'hero.class': 'Class · Game Designer',
+    'hero.title': 'Xin chào, tôi là Phong',
+    'hero.lead': 'Game designer với kinh nghiệm làm game mobile đang vận hành, tập trung vào cân bằng game và thể loại RPG/chiến thuật. Hiện đang phát triển <a href="#inventory">Embers of Aldmere</a>; các dự án trước gồm <a href="projects/the-one-after.html">The One After</a> và <a href="projects/echoes-of-the-depths.html">Echoes of the Depths</a>.',
+    'hero.start': 'Bắt đầu',
+    'hero.cv': 'Tải CV',
+
+    'skills.main': 'Chính',
+    'skills.sub': 'Phụ',
+    'skills.tools': 'Công cụ',
+    'skills.balancing': 'Cân bằng game',
+    'skills.level': 'Level design',
+    'skills.systems': 'Thiết kế hệ thống',
+    'skills.data': 'Phân tích dữ liệu',
+    'skills.gdd': 'Viết GDD',
+
+    'stats.title': 'Chỉ số',
+    'stats.levels': 'Level đã thiết kế cho game live',
+    'stats.titles': 'Game đã phát hành',
+    'stats.projects': 'Dự án cá nhân',
+
+    'inv.title': 'Kho đồ',
+    'inv.legendary': '■ Huyền thoại',
+    'inv.rare': '■ Hiếm',
+    'inv.common': '■ Thường',
+
+    'embers.art': 'Ảnh chụp và GIF sắp ra mắt',
+    'embers.tag': 'Huyền thoại · Đang phát triển',
+    'embers.pitch': '[Giới thiệu ngắn 2 câu: người chơi làm gì và bài toán thiết kế mà game khám phá.]',
+    'embers.genre': 'Thể loại: RPG / Chiến thuật',
+    'embers.role': 'Vai trò: [Vai trò]',
+    'embers.engine': 'Engine: [Engine]',
+    'embers.status': 'Trạng thái: Đang phát triển',
+    'embers.sheet': 'Bảng cân bằng · sắp có',
+    'embers.video': 'Video · sắp có',
+
+    'toa.kind': 'Hiếm · Chơi được · Game jam',
+    'toa.desc': 'Đánh boss theo lượt · Designer, nhóm 3 người · Boss tiến hóa sau mỗi lần bị đánh bại',
+    'eotd.kind': 'Hiếm · Chơi được · Làm một mình',
+    'eotd.desc': 'Metroidvania · Designer &amp; lập trình · Thử thách giải đố giúp làm suy yếu boss',
+    'rf.kind': 'Hiếm · Ghi chú thiết kế',
+    'rf.desc': 'Thủ thành kết hợp hành động · Designer · Cân bằng tháp xoay quanh việc sửa chữa giữa trận',
+    'ls.kind': 'Thường · Bắn súng theo đợt',
+    'am.kind': 'Thường · Match-3',
+    'pit.kind': 'Thường · Giải đố UE5',
+    'kh.kind': 'Thường · Board game',
+
+    'quests.title': 'Nhật ký nhiệm vụ',
+    'job1.when': '▶ Nhiệm vụ hiện tại · 6/2026 – nay',
+    'job1.desc': 'Hơn 1.000 level trên 5 game đã phát hành. Điều chỉnh độ khó, cân bằng kinh tế và phân tích dữ liệu vận hành.',
+    'job2.when': '✓ Hoàn thành · 5/2025 – 9/2025',
+    'job2.title': 'Thực tập sinh Game Design · Percas Game Studio',
+    'job2.desc': 'Thiết kế hơn 100 level cho các game đang vận hành trên Play Store và cân bằng dựa trên dữ liệu người chơi. Duy trì tài liệu GDD của studio và đề xuất ý tưởng game, một số đã được phát triển và phát hành.',
+
+    'case.label': 'Case study · Ghi chú cập nhật',
+    'case.title': 'Làm mượt điểm tăng độ khó đột ngột trong đường cong level',
+    'case.bug': '[Dữ liệu cho thấy gì]',
+    'case.change': '[Đã điều chỉnh gì]',
+    'case.result': '[Kết quả]',
+    'case.soon': 'Phân tích đầy đủ sắp ra mắt',
+    'case.caption': 'Tỉ lệ thua theo level (minh họa)',
+
+    'save.title': 'Gia nhập party?',
+    'save.sub': 'Sẵn sàng cho các vị trí game design về cân bằng, hệ thống và live ops.',
+    'save.slot1': 'Ô 1',
+    'save.slot2': 'Ô 2',
+    'save.meta': 'PDF · cập nhật 3/2026',
+    'save.new': 'Game mới',
+    'save.email': 'Gửi email'
+  };
+
+  var KEY = 'portfolio-lang';
+  var nodes = document.querySelectorAll('[data-i18n]');
+  var english = [];
+  for (var i = 0; i < nodes.length; i++) english.push(nodes[i].innerHTML);
+
+  function apply(lang) {
+    for (var i = 0; i < nodes.length; i++) {
+      var vi = VI[nodes[i].getAttribute('data-i18n')];
+      nodes[i].innerHTML = lang === 'vi' && vi ? vi : english[i];
+    }
+    document.documentElement.lang = lang;
+    var buttons = document.querySelectorAll('[data-lang]');
+    for (var j = 0; j < buttons.length; j++) {
+      buttons[j].setAttribute('aria-pressed', String(buttons[j].getAttribute('data-lang') === lang));
+    }
+    try { localStorage.setItem(KEY, lang); } catch (e) { /* storage unavailable */ }
+  }
+
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) { /* storage unavailable */ }
+  if (!saved) saved = /^vi\b/i.test(navigator.language || '') ? 'vi' : 'en';
+  if (saved === 'vi') apply('vi');
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('[data-lang]');
+    if (btn) apply(btn.getAttribute('data-lang'));
+  });
+})();
