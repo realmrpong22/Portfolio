@@ -41,6 +41,7 @@
     'embers.role': 'Vai trò: Solo designer',
     'embers.engine': 'Engine: Unity 6',
     'embers.status': 'Trạng thái: Đang phát triển',
+    'embers.page': 'Phân tích thiết kế',
     'embers.sheet': 'Bảng cân bằng · sắp có',
     'embers.video': 'Video · sắp có',
 

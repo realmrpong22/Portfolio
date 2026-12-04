@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Embers of Aldmere: tactics RPG with gacha • Unity 6. Design, balancing and meta progression breakdowns by Do Xuan Phong, game designer.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Embers of Aldmere">
+    <meta property="og:description" content="Tactics RPG with living terrain. Design, balancing and meta progression breakdowns.">
+    <meta property="og:url" content="https://realmrpong22.github.io/Portfolio/projects/embers-of-aldmere.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%2310121A'/><rect x='2' y='2' width='12' height='12' fill='none' stroke='%23E8B44A' stroke-width='2'/><rect x='6' y='6' width='4' height='4' fill='%23E8B44A'/></svg>">
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Embers of Aldmere | Do Xuan Phong</title>
+</head>
+
+<body>
+<!--
+  SCAFFOLD. Text in [square brackets] (class="todo") is a placeholder for you to write.
+  Facts and numbers already filled in come from the brief and specs 01-09; check they
+  still match the build. Each .media-slot is where a screenshot, GIF or chart goes:
+  replace the <figure class="media-slot"> with <figure class="media"><img ...><figcaption>...</figcaption></figure>.
+-->
+
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="../index.html" class="brand">Do Xuan Phong</a>
+            <nav class="topnav" aria-label="Sections">
+                <a href="../index.html#experience">Experience</a>
+                <a href="../index.html#projects">Projects</a>
+                <a href="../index.html#case">Case study</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+            <div class="topbar-right">
+                <div class="social">
+                    <a href="https://linkedin.com/in/phong-do-433385311/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://dxphong22.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fa-brands fa-itch-io"></i></a>
+                    <a href="https://github.com/phongdx22" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="project-page">
+
+        <!-- HERO: swap the placeholder for <div class="hero-image"><img src="../images/embers/hero.webp" alt="..."></div> -->
+        <section class="project-hero hero-placeholder">
+            <div class="hero-overlay">
+                <h1>Embers of Aldmere</h1>
+                <p>Tactics RPG + gacha • Unity 6</p>
+                <span class="hero-note">Hero screenshot: a Brazier fire mid-spread</span>
+            </div>
+        </section>
+
+        <!-- AT A GLANCE -->
+        <section class="project-info-section">
+            <div class="project-info-grid">
+                <div class="info-left">
+                    <p>A tactics RPG with living terrain: heroes trigger Ley Seals that flood channels, light spreading fires or grow forest, and you can see exactly which tiles will change before using one. The gacha banner sells new ways to solve a map, not raw power.</p>
+                    <p>This page skips the tour and goes straight to the design decisions, the numbers behind them, and what I'd change.</p>
+
+                    <nav class="bd-jump" aria-label="Breakdowns">
+                        <a href="#design"><span class="label">01</span><span class="name">Design</span><span class="sub">Seals, readability, the banner hero</span></a>
+                        <a href="#balance"><span class="label">02</span><span class="name">Balancing</span><span class="sub">Stat budget, combat matrix, AI</span></a>
+                        <a href="#meta"><span class="label">03</span><span class="name">Meta progression</span><span class="sub">Banner, pity, duplicates, income</span></a>
+                    </nav>
+                </div>
+
+                <div class="info-right">
+                    <div class="info-block"><h3>Role</h3><p>Solo designer</p></div>
+                    <div class="info-block"><h3>Code</h3><p class="todo">[Your call, e.g. "Built with Claude Code from my specs"]</p></div>
+                    <div class="info-block"><h3>Engine</h3><p>Unity 6 · PC and Android</p></div>
+                    <div class="info-block"><h3>Timeframe</h3><p class="todo">[e.g. Nov 2026 – present]</p></div>
+                    <div class="info-block"><h3>Build</h3><p class="todo">[Windows / APK download link]</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEO -->
+        <figure class="media-slot wide"><span>Video: one seal chain, e.g. flood the moat so the fire can't cross (30–60 s)</span></figure>
+
+        <!-- =====================================================
+             01 DESIGN
+        ====================================================== -->
+        <section class="bd" id="design">
+            <span class="bd-kicker">Breakdown 01</span>
+            <h2 class="section-title">Design</h2>
+
+            <!-- Topic -->
+            <article class="bd-topic">
+                <h3>Making a changing map readable</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Problem</dt><dd class="todo">[Terrain that changes mid-battle can feel random. What did you want the player to always know?]</dd></div>
+                        <div><dt>Decision</dt><dd>
+                            <ul>
+                                <li>Every seal changes the map in a fixed way: flood, ignite, grow, lower a bridge.</li>
+                                <li>Fire spreads once per round, only into flammable tiles, all at the same time.</li>
+                                <li>The preview runs the same rules as the real change, so it can't be wrong.</li>
+                                <li>Tiles that will catch fire next round always show an ember outline.</li>
+                            </ul>
+                        </dd></div>
+                        <div><dt>Evidence</dt><dd class="todo">[What playtesters did or said]</dd></div>
+                        <div><dt>What I'd change</dt><dd class="todo">[ ]</dd></div>
+                    </dl>
+                    <figure class="media-slot"><span>GIF: seal preview, then the seal firing</span></figure>
+                </div>
+            </article>
+
+            <!-- Topic -->
+            <article class="bd-topic">
+                <h3>Cutting edge cases for clarity</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Problem</dt><dd class="todo">[Which rules were causing confusing situations or edge cases?]</dd></div>
+                        <div><dt>Decision</dt><dd>
+                            <ul>
+                                <li>Bridges don't burn, so fire always stops at a bridge.</li>
+                                <li>The drawbridge is a one-shot "lower the bridge" seal, like the others.</li>
+                                <li>Ley-charged tiles give a terrain ATK bonus instead of a status.</li>
+                                <li>The Brazier preview shows one round of spread, not two.</li>
+                            </ul>
+                        </dd></div>
+                        <div><dt>Why</dt><dd class="todo">[What each cut saved, and what it cost]</dd></div>
+                    </dl>
+                    <figure class="media-slot"><span>Screenshot: fire stopping at a bridge, or the element rules as a table</span></figure>
+                </div>
+            </article>
+
+            <!-- Topic -->
+            <article class="bd-topic">
+                <h3>A banner hero that adds options, not power</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Problem</dt><dd class="todo">[Why a stronger 5★ would break a tactics game built on fixed maps]</dd></div>
+                        <div><dt>Decision</dt><dd>
+                            <ul>
+                                <li>Elowen's base stats sit level with the 4★ heroes.</li>
+                                <li>Her Heartroot seal breaks the "fire burns overgrowth" rule: it grows over fire and roots only enemies.</li>
+                                <li>Every map can be beaten without her; on map 3 her route is an optional shortcut.</li>
+                            </ul>
+                        </dd></div>
+                        <div><dt>Evidence</dt><dd class="todo">[Map 3 cleared with starters only: turns taken, route used]</dd></div>
+                        <div><dt>What I'd change</dt><dd class="todo">[ ]</dd></div>
+                    </dl>
+                    <figure class="media-slot"><span>Map 3 overhead: the Elowen route vs the route without her</span></figure>
+                </div>
+            </article>
+
+            <!-- Topic -->
+            <article class="bd-topic">
+                <h3 class="todo">[One map: e.g. Riverside Village]</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Teaches</dt><dd class="todo">[e.g. water beats fire; the enemy lights the village on turn 3 so the player sees fire spread before using it]</dd></div>
+                        <div><dt>Intended solutions</dt><dd class="todo">[ ]</dd></div>
+                        <div><dt>Playtest</dt><dd class="todo">[What confused testers → change → result]</dd></div>
+                    </dl>
+                    <figure class="media-slot"><span>Map overhead with seals and spawns marked</span></figure>
+                </div>
+            </article>
+        </section>
+
+        <!-- =====================================================
+             02 BALANCING
+        ====================================================== -->
+        <section class="bd" id="balance">
+            <span class="bd-kicker">Breakdown 02</span>
+            <h2 class="section-title">Balancing</h2>
+
+            <article class="bd-topic">
+                <h3>Hero stat budget</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Goal</dt><dd>Every hero gets the same total budget, weighted by role, and skills cost budget. That makes the roster fair by design, and shows the banner hero is a sidegrade.</dd></div>
+                        <div><dt>How</dt><dd class="todo">[Stat weights, what a skill costs, how you priced one example skill]</dd></div>
+                        <div><dt>What I'd change</dt><dd class="todo">[ ]</dd></div>
+                    </dl>
+                    <figure class="media-slot"><span>Screenshot: stat budget sheet</span></figure>
+                </div>
+            </article>
+
+            <article class="bd-topic">
+                <h3>Combat matrix</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Goal</dt><dd>Damage and hits-to-kill for every hero against every enemy, to catch outliers before playtesting does.</dd></div>
+                        <div><dt>Outlier found</dt><dd class="todo">[e.g. "Mira kills Bandits in 2 hits, everyone else needs 3" → kept or changed, and why]</dd></div>
+                        <div><dt>Damage floor of 0</dt><dd class="todo">[Physical = ATK − DEF, magic = ATK − RES, minimum 0. Why 0 and not 1?]</dd></div>
+                    </dl>
+                    <figure class="media-slot"><span>Screenshot: combat matrix, outlier highlighted</span></figure>
+                </div>
+            </article>
+
+            <article class="bd-topic">
+                <h3>Enemy AI scoring</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Rule</dt><dd>
+                            <p class="formula">score = damage + KO bonus − counter damage × counter weight</p>
+                            <ul>
+                                <li>Bandits are reckless: KO bonus 100, counter weight 0.25.</li>
+                                <li>Knights and the Commander are careful: counter weight 1.0, and they prefer Ley-charged tiles.</li>
+                                <li>Every decision is logged with its score, so tuning is readable.</li>
+                            </ul>
+                        </dd></div>
+                        <div><dt>Why</dt><dd class="todo">[What these profiles make the player do differently against each enemy]</dd></div>
+                    </dl>
+                    <figure class="media-slot"><span>Screenshot: AI debug log, or danger zone overlay</span></figure>
+                </div>
+            </article>
+
+            <article class="bd-topic">
+                <h3>Sheet to game</h3>
+                <ol class="pipeline">
+                    <li>Google Sheets</li>
+                    <li>CSV export</li>
+                    <li>Unity importer</li>
+                    <li>Hero / enemy data</li>
+                    <li>Play and tune</li>
+                </ol>
+                <p class="bd-note">Columns are found by name, so the sheet can be reordered. Bad rows are skipped and logged with row and column, and only changed assets are touched. <span class="todo">[One line on how many tuning passes this took]</span></p>
+            </article>
+        </section>
+
+        <!-- =====================================================
+             03 META PROGRESSION
+        ====================================================== -->
+        <section class="bd" id="meta">
+            <span class="bd-kicker">Breakdown 03</span>
+            <h2 class="section-title">Meta progression</h2>
+
+            <article class="bd-topic">
+                <h3>Banner rates and pity</h3>
+                <div class="bd-grid">
+                    <div>
+                        <table class="bd-table">
+                            <tbody>
+                                <tr><th>Rates</th><td>5★ 2% · 4★ 18% · 3★ 80%</td></tr>
+                                <tr><th>Soft pity</th><td>From pull 65, 5★ rate +6 points per pull</td></tr>
+                                <tr><th>Hard pity</th><td>Pull 80</td></tr>
+                                <tr><th>10-pull</th><td>At least one 4★ or better</td></tr>
+                                <tr><th>Cost</th><td>160 crystals per pull · 1,600 per 10</td></tr>
+                            </tbody>
+                        </table>
+                        <dl class="pdec">
+                            <div><dt>Simulation</dt><dd class="todo">[Simulate Banner, 100,000 pulls: real 5★ rate, average and median pulls per 5★, % from soft and hard pity]</dd></div>
+                            <div><dt>Why these numbers</dt><dd class="todo">[ ]</dd></div>
+                        </dl>
+                    </div>
+                    <figure class="media-slot"><span>Chart: pulls needed per 5★ (from the simulation)</span></figure>
+                </div>
+            </article>
+
+            <article class="bd-topic">
+                <h3>Duplicates and Echoes</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Rule</dt><dd>
+                            <ul>
+                                <li>A 4★ or 5★ duplicate raises Echo by 1, up to Echo 2. Past that, and for 3★ duplicates, you get Ley Shards.</li>
+                                <li>100 shards buys an Echo level, so bad luck still progresses.</li>
+                                <li>Echo 1 unlocks a choice of alternate skill, a sidegrade, not more stats.</li>
+                            </ul>
+                        </dd></div>
+                        <div><dt>Why</dt><dd class="todo">[Why sidegrades instead of stat boosts]</dd></div>
+                    </dl>
+                    <figure class="media-slot"><span>Screenshot: hero detail with the skill choice</span></figure>
+                </div>
+            </article>
+
+            <article class="bd-topic">
+                <h3>Crystal income</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Sources</dt><dd>
+                            <ul>
+                                <li>First clears of each map.</li>
+                                <li>Deeds: 12 lifetime objectives paying 1,750 crystals in total (placeholder values), about 11 pulls.</li>
+                                <li>One free 10-pull at the start.</li>
+                            </ul>
+                        </dd></div>
+                        <div><dt>The question</dt><dd class="todo">[How far does a free player get toward hard pity (12,800 crystals)? Weeks or maps to Elowen]</dd></div>
+                        <div><dt>Deeds as teaching</dt><dd class="todo">[e.g. "Firebreak: put out 10 burning tiles" teaches water beats fire]</dd></div>
+                    </dl>
+                    <figure class="media-slot"><span>Screenshot: Deeds screen, or the economy sheet</span></figure>
+                </div>
+            </article>
+
+            <article class="bd-topic">
+                <h3>Fair-gacha rules</h3>
+                <ul class="rules">
+                    <li>Every map can be beaten with the four free starters.</li>
+                    <li>The banner hero opens a new route; she doesn't raise stats.</li>
+                    <li>No deed requires a gacha hero.</li>
+                    <li>Rates, pity and duplicate rules are shown in full in the game.</li>
+                </ul>
+            </article>
+        </section>
+
+        <nav class="project-nav" aria-label="More projects">
+            <a href="kingdom-and-heroes.html"><span class="label">← Previous project</span><span class="name">Kingdom and Heroes</span></a>
+            <a href="the-one-after.html" class="next"><span class="label">Next project →</span><span class="name">The One After</span></a>
+        </nav>
+    </main>
+
+</body>
+
+</html>
