@@ -11,7 +11,7 @@
     'hero.status': 'Sẵn sàng cho cơ hội mới',
     'hero.class': 'Game Designer',
     'hero.title': 'Xin chào, tôi là Phong',
-    'hero.lead': 'Game designer với kinh nghiệm làm game mobile đang vận hành, tập trung vào cân bằng game và thể loại RPG/chiến thuật. Hiện đang phát triển <a href="#inventory">Embers of Aldmere</a>; các dự án trước gồm <a href="projects/the-one-after.html">The One After</a> và <a href="projects/echoes-of-the-depths.html">Echoes of the Depths</a>.',
+    'hero.lead': 'Game designer với kinh nghiệm làm game mobile đang vận hành, tập trung vào cân bằng game và thể loại RPG/chiến thuật. Hiện đang phát triển <a href="projects/embers-of-aldmere.html">Embers of Aldmere</a>; các dự án trước gồm <a href="projects/the-one-after.html">The One After</a> và <a href="projects/echoes-of-the-depths.html">Echoes of the Depths</a>.',
     'hero.start': 'Xem dự án',
     'hero.cv': 'Tải CV',
 

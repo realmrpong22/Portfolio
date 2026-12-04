@@ -1987,3 +1987,8 @@ li::marker {
   object-fit: cover;
   display: block;
 }
+
+/* Embers topics without an image yet: text only, kept to a readable width */
+.bd-solo {
+  max-width: 760px;
+}
