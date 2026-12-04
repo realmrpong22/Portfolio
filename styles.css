@@ -2067,3 +2067,16 @@ li::marker {
 .prose p + p {
   margin-top: 12px;
 }
+
+.prose ul {
+  margin: 12px 0 0;
+  padding-left: 20px;
+}
+
+.prose li + li {
+  margin-top: 6px;
+}
+
+.prose .formula {
+  margin: 12px 0;
+}
