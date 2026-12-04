@@ -36,7 +36,7 @@
 
     'embers.art': 'Ảnh chụp và GIF sắp ra mắt',
     'embers.tag': 'Nổi bật · Đang phát triển',
-    'embers.pitch': 'Tactics RPG nơi chiến trường cũng là đối thủ: ấn chú thay đổi địa hình giữa trận, như lửa lan dần theo từng lượt. Chọn đội 3 tướng cho mỗi bản đồ từ tướng khởi đầu và gacha.',
+    'embers.pitch': 'Tactics RPG với địa hình sống: tướng kích hoạt Ley Seal để dẫn nước tràn kênh, châm lửa lan dần hoặc mọc rừng, và mọi thay đổi đều được xem trước khi xác nhận. Banner gacha mang lại cách mới để giải bản đồ, không phải sức mạnh thuần túy.',
     'embers.genre': 'Thể loại: Tactics RPG có gacha',
     'embers.role': 'Vai trò: Solo designer',
     'embers.engine': 'Engine: Unity 6',
