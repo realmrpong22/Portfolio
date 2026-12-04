@@ -46,7 +46,7 @@
     'embers.video': 'Video · sắp có',
 
     'toa.kind': 'Chơi được · Game jam',
-    'toa.desc': 'Đánh boss theo lượt · Designer &amp; lập trình, nhóm 3 người · Boss tiến hóa sau mỗi lần bị đánh bại',
+    'toa.desc': 'Đánh boss theo lượt · Designer &amp; developer, nhóm 3 người · Boss tiến hóa sau mỗi lần bị đánh bại',
     'eotd.kind': 'Chơi được · Dự án cá nhân',
     'eotd.desc': 'Metroidvania · Designer &amp; lập trình · Thử thách giải đố giúp làm suy yếu boss',
     'rf.kind': 'Phân tích thiết kế',
