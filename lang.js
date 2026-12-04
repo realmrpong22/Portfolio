@@ -95,7 +95,7 @@
     'case.change': 'Chuyển thành quy tắc cho 75 level đầu của Catdom; tôi thiết kế level 31–40.',
     'case.result': 'Đã A/B test, kết quả chưa rõ ràng. Bài học: điều chỉnh game tham khảo cho phù hợp, không sao chép.',
     'case.read': 'Xem case study',
-    'case.caption': 'Catdom level 1–75: cứ 5 level có 1 level khó',
+    'case.caption': 'Level 34 do tôi thiết kế: bàn chơi mở ra qua ba phase',
 
     'save.title': 'Liên hệ',
     'save.sub': 'Sẵn sàng cho các vị trí game design về cân bằng, hệ thống và live ops.',

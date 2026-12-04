@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://realmrpong22.github.io/Portfolio/projects/catdom-case-study.html">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%2310121A'/><rect x='2' y='2' width='12' height='12' fill='none' stroke='%23E8B44A' stroke-width='2'/><rect x='6' y='6' width='4' height='4' fill='%23E8B44A'/></svg>">
 
-    <link rel="stylesheet" href="../styles.css?v=3">
+    <link rel="stylesheet" href="../styles.css?v=4">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
         integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
@@ -56,22 +56,20 @@
         <header class="case-head">
             <span data-i18n="cs.1" class="bd-kicker">Level design case study</span>
             <h1 data-i18n="cs.2">Borrowing a top-chart level curve for Catdom</h1>
-            <p data-i18n="cs.3" class="case-lead">I broke down the first 100 levels of Block Out, a top-charting colour-sort puzzle, and turned what I found into level design rules for Catdom. My lead combined my research with the rest of the team's into one proposal, the team rebuilt Catdom's first 75 levels on that curve for an A/B test, and I designed levels 31–40.</p>
         </header>
 
         <section class="project-info-section">
             <div class="project-info-grid">
                 <div class="info-left">
-                    <nav class="bd-jump" aria-label="Sections">
-                        <a href="#reference"><span class="label">01</span><span data-i18n="cs.4" class="name">The reference</span><span data-i18n="cs.5" class="sub">What Block Out does</span></a>
-                        <a href="#apply"><span class="label">02</span><span data-i18n="cs.6" class="name">Applying it</span><span data-i18n="cs.7" class="sub">The curve and the rules</span></a>
-                        <a href="#block"><span class="label">03</span><span data-i18n="cs.8" class="name">My levels</span><span data-i18n="cs.9" class="sub">Levels 31–40</span></a>
-                    </nav>
+                    <ul class="tldr">
+                        <li><span class="tag-research" data-i18n="cs.4">Research</span><span data-i18n="cs.5">Broke down the first 100 levels of Block Out, a top-charting colour-sort puzzle.</span></li>
+                        <li><span class="tag-change" data-i18n="cs.6">Change</span><span data-i18n="cs.7">Turned it into rules for Catdom's first 75 levels, and designed levels 31–40.</span></li>
+                        <li><span class="tag-result" data-i18n="cs.8">Result</span><span data-i18n="cs.9">A/B tested, inconclusive. Lesson: adapt a reference, don't copy it.</span></li>
+                    </ul>
                 </div>
                 <div class="info-right">
                     <div class="info-block"><h3 data-i18n="cs.10">Game</h3><p data-i18n="cs.11">Catdom · XGame Studio · 1M+ downloads</p></div>
                     <div class="info-block"><h3 data-i18n="cs.12">My part</h3><p data-i18n="cs.13">Block Out research, levels 31–40</p></div>
-                    <div class="info-block"><h3 data-i18n="cs.14">Reference</h3><p data-i18n="cs.15">Block Out (Grand Games), levels 1–100</p></div>
                     <div class="info-block"><h3 data-i18n="cs.16">Status</h3><p data-i18n="cs.17">A/B tested, not adopted</p></div>
                 </div>
             </div>
@@ -85,26 +83,24 @@
             <div class="finding-grid">
                 <article class="finding">
                     <h3 data-i18n="cs.19">A fixed rhythm</h3>
-                    <p data-i18n="cs.20">From level 10, a hard level every 5 levels: hard on levels ending in 4, super hard on levels ending in 9. A new blocker arrives right after each peak, followed by easy levels to get used to it.</p>
-                    <p data-i18n="cs.21" class="finding-why">Long-term players learn the rhythm and always get four breathers before the next spike.</p>
+                    <p data-i18n="cs.20">Hard on levels ending in 4, super hard on 9. A new blocker right after each peak.</p>
                 </article>
                 <article class="finding">
                     <h3 data-i18n="cs.22">Linear solutions</h3>
-                    <p data-i18n="cs.23">Boards are packed full or nearly full, with one valid opening move. Most levels have one way through, so every move feels necessary.</p>
-                    <p data-i18n="cs.24" class="finding-why">Hard levels are hard because of the number of moves under time pressure, not because the answer is hidden.</p>
+                    <p data-i18n="cs.23">Packed boards, one way through. Hard means more moves, not a hidden answer.</p>
                 </article>
                 <article class="finding">
                     <h3 data-i18n="cs.25">Ordered doors</h3>
-                    <p data-i18n="cs.26">Numbered Ice Doors open in a set order: clearing enough blocks opens door 1, then 2, then 3. The designer's intended route becomes something the player can read.</p>
+                    <p data-i18n="cs.26">Numbered Ice Doors open in order, so the intended route is readable.</p>
                 </article>
                 <article class="finding">
                     <h3 data-i18n="cs.27">Phases</h3>
-                    <p data-i18n="cs.28">Shutters lock part of the board until enough blocks are cleared, splitting a big level into mini-levels. Combined with Ice Doors, the route through a level is always clear.</p>
+                    <p data-i18n="cs.28">Shutters lock part of the board, splitting a big level into mini-levels.</p>
                 </article>
             </div>
 
-            <article class="bd-topic">
-                <h3 data-i18n="cs.29">Difficulty standards I pulled out</h3>
+            <details class="more">
+                <summary data-i18n="cs.29">Difficulty standards I pulled out</summary>
                 <div class="table-scroll">
                     <table class="bd-table grid3">
                         <thead><tr><th></th><th data-i18n="cs.30">Normal</th><th data-i18n="cs.31">Hard</th><th data-i18n="cs.32">Super hard</th></tr></thead>
@@ -116,7 +112,7 @@
                         </tbody>
                     </table>
                 </div>
-            </article>
+            </details>
         </section>
 
         <!-- 02 APPLY -->
@@ -238,7 +234,7 @@
                         <span data-i18n="cs.51" class="key"><i style="background:#4E5464"></i>Normal</span>
                         <span data-i18n="cs.52" class="key"><i style="background:#C4912F"></i>Hard</span>
                         <span data-i18n="cs.53" class="key"><i style="background:#F5D38A"></i>Super hard</span>
-                        <span data-i18n="cs.54" class="key-note">Labels mark where each new blocker arrives. Hover a bar for the level.</span>
+                        <span data-i18n="cs.54" class="key-note">Labels mark new blockers.</span>
                     </figcaption>
                 </figure>
             </article>
@@ -247,22 +243,21 @@
                 <article class="finding">
                     <h3 data-i18n="cs.55">What carried over</h3>
                     <ul>
-                        <li data-i18n="cs.56">The rhythm: hard on x4, super hard on x9, new blockers after a peak.</li>
-                        <li data-i18n="cs.57">Curtain works like Shutter and splits a level into phases.</li>
-                        <li data-i18n="cs.58">Numbered ice holes order the route like Ice Doors.</li>
+                        <li data-i18n="cs.56">The x4 / x9 difficulty rhythm.</li>
+                        <li data-i18n="cs.57">Curtain splits a level into phases, like Shutter.</li>
+                        <li data-i18n="cs.58">Numbered ice holes set the route, like Ice Doors.</li>
                     </ul>
                 </article>
                 <article class="finding">
                     <h3 data-i18n="cs.59">What didn't carry over</h3>
                     <ul>
-                        <li data-i18n="cs.60">In Catdom, a 1×1 block takes two cells to clear a cat, not one, so linear levels came out easier than in Block Out.</li>
-                        <li data-i18n="cs.61">Block Out can use many same-colour blocks safely; in Catdom that risks stuck states, so I recommended varied colours and Catdom's existing Butterfly blocker.</li>
-                        <li data-i18n="cs.62">Catdom's difficulty came from finding a hidden bottleneck. A linear level shows the route, so the challenge has to come from elsewhere, e.g. counters like Curtain's.</li>
+                        <li data-i18n="cs.60">Catdom's blocks clear differently, so linear levels came out easier than in Block Out.</li>
+                        <li data-i18n="cs.62">Catdom is hard because of a hidden bottleneck; a linear route gives it away.</li>
                     </ul>
                 </article>
                 <article class="finding">
                     <h3 data-i18n="cs.63">A risk I flagged</h3>
-                    <p data-i18n="cs.64">Generator and Lift add blocks while the player is playing. Every other blocker opens when the designer planned it, so the designer controls the board state; these two don't, which makes stuck states hard to test for. My recommendation: limit where they can spawn, or test their edge cases thoroughly.</p>
+                    <p data-i18n="cs.64">Generator and Lift add blocks mid-level, which makes stuck states hard to test. I recommended limiting where they spawn.</p>
                 </article>
             </div>
         </section>
@@ -271,41 +266,6 @@
         <section class="bd" id="block">
             <span class="bd-kicker">03</span>
             <h2 data-i18n="cs.65" class="section-title">My levels: 31–40</h2>
-
-            <article class="bd-topic">
-                <h3 data-i18n="cs.66">The block at a glance</h3>
-                <div class="table-scroll">
-                    <table class="bd-table block-table">
-                        <thead><tr><th data-i18n="cs.67">Level</th><th data-i18n="cs.68">Tag</th><th data-i18n="cs.69">Role in the block</th></tr></thead>
-                        <tbody>
-                            <tr class="hl"><td>31</td><td data-i18n="cs.70">Normal</td><td data-i18n="cs.71">Warm-up with known blockers (my first version went to the backlog as a hard level, see below)</td></tr>
-                            <tr><td>32</td><td data-i18n="cs.72">Normal</td><td data-i18n="cs.73">Warm-up, adds Tunnel</td></tr>
-                            <tr><td>33</td><td data-i18n="cs.74">Normal</td><td data-i18n="cs.75">Short breather before the spike</td></tr>
-                            <tr class="hl"><td>34</td><td data-i18n="cs.76">Hard</td><td data-i18n="cs.77">First spike: curtains split the level into phases</td></tr>
-                            <tr><td>35</td><td data-i18n="cs.78">Normal</td><td data-i18n="cs.79">Tutorial for Generator (adds a set number of new holes): on its own, on an open board, with a long timer</td></tr>
-                            <tr><td>36</td><td data-i18n="cs.80">Normal</td><td data-i18n="cs.81">Short repeat of Generator</td></tr>
-                            <tr><td>37</td><td data-i18n="cs.82">Normal</td><td data-i18n="cs.83">Generator mixed with known blockers for the first time</td></tr>
-                            <tr><td>38</td><td data-i18n="cs.84">Normal</td><td data-i18n="cs.85">Practice with the same mix</td></tr>
-                            <tr><td>39</td><td data-i18n="cs.86">Super hard</td><td data-i18n="cs.87">Peak: every blocker of the block, longest timer</td></tr>
-                            <tr><td>40</td><td data-i18n="cs.88">Normal</td><td data-i18n="cs.89">Release after the peak</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-            </article>
-
-            <!-- Level 31 -->
-            <article class="bd-topic">
-                <h3 data-i18n="cs.90">Level 31 · built as Normal, saved for a Hard slot</h3>
-                <div class="bd-grid">
-                    <dl class="pdec">
-                        <div><dt data-i18n="cs.91">What happened</dt><dd data-i18n="cs.92">I built it as the warm-up for my block. In review it was flagged as too hard for a normal level, so instead of cutting it, I moved it to the backlog to become a hard level later in the curve.</dd></div>
-                        <div><dt data-i18n="cs.93">Why it was too hard</dt><dd data-i18n="cs.94">The board is packed, and the manoeuvres it needs are too complicated for a normal level. Four numbered ice blocks and two ice holes (each takes 1 off per hole or box cleared) set a long order of moves.</dd></div>
-                        <div><dt data-i18n="cs.95">What I took from it</dt><dd data-i18n="cs.96">Check a level against the difficulty standards before tagging it. But a level that fails its slot can still be a good level; it just belongs somewhere else in the curve.</dd></div>
-                        <div><dt data-i18n="cs.97">Why I still like it</dt><dd data-i18n="cs.98">It's very fun to play: solving it is all about manoeuvring blocks through a tight space.</dd></div>
-                    </dl>
-                    <figure class="media level-shot"><img src="../images/case/catdom-31.webp" alt="Level 31: a packed board with four numbered ice blocks, coloured holes, cats and numbered ice holes around the edge" width="784" height="940" loading="lazy"><figcaption data-i18n="cs.99">Level 31</figcaption></figure>
-                </div>
-            </article>
 
             <!-- Level 34 -->
             <article class="bd-topic">
@@ -316,13 +276,43 @@
                     <figure><img src="../images/case/catdom-34-3.webp" alt="Level 34 late: both curtains open and the whole board is in play" width="589" height="706" loading="lazy"><figcaption data-i18n="cs.103">3 · The whole board is in play</figcaption></figure>
                 </div>
                 <dl class="pdec cols">
-                    <div><dt data-i18n="cs.104">How it works</dt><dd data-i18n="cs.105">Two curtains and four numbered ice holes. Every hole or box cleared takes 1 off each counter, so the board opens in a fixed order.</dd></div>
-                    <div><dt data-i18n="cs.106">Where the difficulty is</dt><dd data-i18n="cs.107">The player only ever sees part of the board, but still has to find the right placement of holes to clear it bit by bit and reveal the next section.</dd></div>
-                    <div><dt data-i18n="cs.108">From Block Out</dt><dd data-i18n="cs.109">Phases through Shutter (Curtain here) and an ordered route through numbered doors (ice holes here).</dd></div>
-                    <div><dt data-i18n="cs.110">Why it's my favourite</dt><dd data-i18n="cs.111">It's properly difficult and still shows linear progression clearly.</dd></div>
+                    <div><dt data-i18n="cs.104">How it works</dt><dd data-i18n="cs.105">Block Out's phases and ordered route, rebuilt with Catdom's curtains and numbered ice holes. Each clear counts them down.</dd></div>
+                    <div><dt data-i18n="cs.110">Why it's my favourite</dt><dd data-i18n="cs.111">It's properly hard, but the route stays readable: place the holes right in a small space to reveal the next part.</dd></div>
                 </dl>
             </article>
 
+            <!-- Level 31 -->
+            <article class="bd-topic">
+                <h3 data-i18n="cs.90">Level 31 · built as Normal, saved for a Hard slot</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt data-i18n="cs.91">What happened</dt><dd data-i18n="cs.92">Built as the block's warm-up, flagged as too hard for Normal: a packed board and a long chain of moves. I moved it to the backlog for a Hard slot instead of cutting it.</dd></div>
+                        <div><dt data-i18n="cs.95">What I took from it</dt><dd data-i18n="cs.96">Check a level against the standards before tagging it. A level that misses its slot can still be a good level somewhere else in the curve.</dd></div>
+                    </dl>
+                    <figure class="media level-shot"><img src="../images/case/catdom-31.webp" alt="Level 31: a packed board with four numbered ice blocks, coloured holes, cats and numbered ice holes around the edge" width="784" height="940" loading="lazy"><figcaption data-i18n="cs.99">Level 31</figcaption></figure>
+                </div>
+            </article>
+
+            <details class="more">
+                <summary data-i18n="cs.66">All 10 levels at a glance</summary>
+                <div class="table-scroll">
+                    <table class="bd-table block-table">
+                        <thead><tr><th data-i18n="cs.67">Level</th><th data-i18n="cs.68">Tag</th><th data-i18n="cs.69">Role in the block</th></tr></thead>
+                        <tbody>
+                            <tr class="hl"><td>31</td><td data-i18n="cs.70">Normal</td><td data-i18n="cs.71">Warm-up with known blockers</td></tr>
+                            <tr><td>32</td><td data-i18n="cs.72">Normal</td><td data-i18n="cs.73">Warm-up, adds Tunnel</td></tr>
+                            <tr><td>33</td><td data-i18n="cs.74">Normal</td><td data-i18n="cs.75">Short breather before the spike</td></tr>
+                            <tr class="hl"><td>34</td><td data-i18n="cs.76">Hard</td><td data-i18n="cs.77">First spike: curtains split the level into phases</td></tr>
+                            <tr><td>35</td><td data-i18n="cs.78">Normal</td><td data-i18n="cs.79">Tutorial for Generator on an open board, long timer</td></tr>
+                            <tr><td>36</td><td data-i18n="cs.80">Normal</td><td data-i18n="cs.81">Short repeat of Generator</td></tr>
+                            <tr><td>37</td><td data-i18n="cs.82">Normal</td><td data-i18n="cs.83">Generator mixed with known blockers for the first time</td></tr>
+                            <tr><td>38</td><td data-i18n="cs.84">Normal</td><td data-i18n="cs.85">Practice with the same mix</td></tr>
+                            <tr><td>39</td><td data-i18n="cs.86">Super hard</td><td data-i18n="cs.87">Peak: every blocker of the block, longest timer</td></tr>
+                            <tr><td>40</td><td data-i18n="cs.88">Normal</td><td data-i18n="cs.89">Release after the peak</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
         </section>
 
         <!-- OUTCOME -->
@@ -331,19 +321,16 @@
             <h2 data-i18n="cs.112" class="section-title">Outcome and what I'd do differently</h2>
             <article class="bd-topic">
                 <dl class="pdec">
-                    <div><dt data-i18n="cs.113">Outcome</dt><dd data-i18n="cs.114">The new curve ran as an A/B test against the existing levels. The results weren't conclusive, and the variant wasn't adopted.</dd></div>
-                    <div><dt data-i18n="cs.115">What I'd do differently</dt><dd>
-                        <p data-i18n="cs.116">Adapt Block Out, don't copy it. The version that went into the test followed Block Out closely: the cats on the board were moved into boxes, so only the holes were left to play with. That made Catdom play like Block Out, without the thing that makes Catdom hard.</p>
-                        <p data-i18n="cs.117">As my research concluded, the two games get their difficulty from different places: Block Out from the number of moves, Catdom from finding a hidden bottleneck. I'd take Block Out's structure (the difficulty rhythm, phases and an ordered route) and keep Catdom's bottleneck puzzles inside it, adding counters like Curtain's where a level needs more challenge.</p>
-                    </dd></div>
+                    <div><dt data-i18n="cs.113">Outcome</dt><dd data-i18n="cs.114">A/B tested against the existing levels. The results weren't conclusive, and the variant wasn't adopted.</dd></div>
+                    <div><dt data-i18n="cs.115">What I'd do differently</dt><dd data-i18n="cs.116">Adapt, don't copy. The test version followed Block Out closely and moved the cats into boxes, which took away what makes Catdom hard. I'd keep Block Out's structure (rhythm, phases, ordered route) and put Catdom's bottleneck puzzles inside it.</dd></div>
                 </dl>
             </article>
         </section>
 
     </main>
 
-    <script src="../i18n/catdom-case-study.vi.js?v=3"></script>
-    <script src="../lang.js?v=3"></script>
+    <script src="../i18n/catdom-case-study.vi.js?v=4"></script>
+    <script src="../lang.js?v=4"></script>
 </body>
 
 </html>
