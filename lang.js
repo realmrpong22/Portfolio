@@ -65,6 +65,7 @@
     'titles.genre.carnival-blast': 'Giải đố bắn pháo vật lý',
     'titles.genre.royal-hive': 'Giải đố phân loại màu 3D',
     'titles.genre.fish-jam-fever': 'Giải đố phân loại cá',
+    'titles.genre.block-world': 'Giải đố phân loại màu 3D',
     'job1.when': 'Hiện tại · 6/2026 – nay',
     'job1.desc': 'Hơn 1.000 level trên 5 game đã phát hành. Điều chỉnh độ khó, cân bằng kinh tế và phân tích dữ liệu vận hành.',
     'job2.when': '5/2025 – 9/2025',
