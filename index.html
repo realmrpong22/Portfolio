@@ -106,10 +106,10 @@
                         <div class="stat-num">1,000+</div>
                         <div class="stat-lbl" data-i18n="stats.levels">Live levels designed</div>
                     </div>
-                    <div>
+                    <a href="#titles" class="stat-link">
                         <div class="stat-num">5</div>
-                        <div class="stat-lbl" data-i18n="stats.titles">Titles shipped</div>
-                    </div>
+                        <div class="stat-lbl"><span data-i18n="stats.titles">Titles shipped</span> →</div>
+                    </a>
                     <div>
                         <div class="stat-num">8</div>
                         <div class="stat-lbl" data-i18n="stats.projects">Personal projects</div>
@@ -238,6 +238,120 @@
                     </div>
                 </article>
 
+                <!-- Shipped titles at current job (TODO: contributions, 5th game) -->
+                <div class="titles" id="titles">
+                    <p class="label titles-head" data-i18n="titles.head">Shipped titles (5)</p>
+                    <div class="title-tabs">
+                        <button type="button" class="title-tab" id="tab-catdom" aria-expanded="false" aria-controls="panel-catdom">
+                            <img src="images/games/catdom-icon.webp" alt="" width="64" height="64" loading="lazy">
+                            <span>Catdom: Color Hole</span>
+                        </button>
+                        <button type="button" class="title-tab" id="tab-carnival-blast" aria-expanded="false" aria-controls="panel-carnival-blast">
+                            <img src="images/games/carnival-blast-icon.webp" alt="" width="64" height="64" loading="lazy">
+                            <span>Carnival Blast!</span>
+                        </button>
+                        <button type="button" class="title-tab" id="tab-royal-hive" aria-expanded="false" aria-controls="panel-royal-hive">
+                            <img src="images/games/royal-hive-icon.webp" alt="" width="64" height="64" loading="lazy">
+                            <span>Royal Hive: Color Flow</span>
+                        </button>
+                        <button type="button" class="title-tab" id="tab-fish-jam-fever" aria-expanded="false" aria-controls="panel-fish-jam-fever">
+                            <img src="images/games/fish-jam-fever-icon.webp" alt="" width="64" height="64" loading="lazy">
+                            <span>Fish Jam Fever</span>
+                        </button>
+                        <button type="button" class="title-tab" id="tab-game5" aria-expanded="false" aria-controls="panel-game5">
+                            <span class="title-icon-empty" aria-hidden="true"><i class="fa-solid fa-gamepad"></i></span>
+                            <span>[Game 5]</span>
+                        </button>
+                    </div>
+                    <div class="title-panel" id="panel-catdom" role="region" aria-labelledby="tab-catdom" hidden>
+                        <div class="title-shots">
+                                <img src="images/games/catdom-1.webp" alt="Catdom: Color Hole screenshot 1" loading="lazy">
+                                <img src="images/games/catdom-2.webp" alt="Catdom: Color Hole screenshot 2" loading="lazy">
+                                <img src="images/games/catdom-3.webp" alt="Catdom: Color Hole screenshot 3" loading="lazy">
+                        </div>
+                        <div class="title-info">
+                            <h4>Catdom: Color Hole</h4>
+                            <p class="label"><span data-i18n="titles.genre.catdom">Cat-sorting slide puzzle</span> · 1M+ <span data-i18n="titles.downloads">downloads</span></p>
+                            <p class="pixel title-sub" data-i18n="titles.did">What I did</p>
+                            <ul>
+                                <li>[What you did on this game]</li>
+                                <li>[e.g. levels designed, level range, features]</li>
+                            </ul>
+                            <div class="actions">
+                                <a href="https://play.google.com/store/apps/details?id=com.drop.cat.color.hole.puzzle" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-gold"><i class="fa-brands fa-google-play"></i> Google Play</a>
+                                    <a href="#case" class="btn btn-small" data-i18n="titles.case">Read the case study</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="title-panel" id="panel-carnival-blast" role="region" aria-labelledby="tab-carnival-blast" hidden>
+                        <div class="title-shots">
+                                <img src="images/games/carnival-blast-1.webp" alt="Carnival Blast! screenshot 1" loading="lazy">
+                                <img src="images/games/carnival-blast-2.webp" alt="Carnival Blast! screenshot 2" loading="lazy">
+                                <img src="images/games/carnival-blast-3.webp" alt="Carnival Blast! screenshot 3" loading="lazy">
+                        </div>
+                        <div class="title-info">
+                            <h4>Carnival Blast!</h4>
+                            <p class="label"><span data-i18n="titles.genre.carnival-blast">Physics cannon puzzle</span> · 500K+ <span data-i18n="titles.downloads">downloads</span></p>
+                            <p class="pixel title-sub" data-i18n="titles.did">What I did</p>
+                            <ul>
+                                <li>[What you did on this game]</li>
+                                <li>[e.g. levels designed, level range, features]</li>
+                            </ul>
+                            <div class="actions">
+                                <a href="https://play.google.com/store/apps/details?id=com.carnival.blast.smash3d" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-gold"><i class="fa-brands fa-google-play"></i> Google Play</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="title-panel" id="panel-royal-hive" role="region" aria-labelledby="tab-royal-hive" hidden>
+                        <div class="title-shots">
+                                <img src="images/games/royal-hive-1.webp" alt="Royal Hive: Color Flow screenshot 1" loading="lazy">
+                                <img src="images/games/royal-hive-2.webp" alt="Royal Hive: Color Flow screenshot 2" loading="lazy">
+                                <img src="images/games/royal-hive-3.webp" alt="Royal Hive: Color Flow screenshot 3" loading="lazy">
+                        </div>
+                        <div class="title-info">
+                            <h4>Royal Hive: Color Flow</h4>
+                            <p class="label"><span data-i18n="titles.genre.royal-hive">3D colour-sorting puzzle</span> · 1K+ <span data-i18n="titles.downloads">downloads</span></p>
+                            <p class="pixel title-sub" data-i18n="titles.did">What I did</p>
+                            <ul>
+                                <li>[What you did on this game]</li>
+                                <li>[e.g. levels designed, level range, features]</li>
+                            </ul>
+                            <div class="actions">
+                                <a href="https://play.google.com/store/apps/details?id=com.game.royal.hive" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-gold"><i class="fa-brands fa-google-play"></i> Google Play</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="title-panel" id="panel-fish-jam-fever" role="region" aria-labelledby="tab-fish-jam-fever" hidden>
+                        <div class="title-shots">
+                                <img src="images/games/fish-jam-fever-1.webp" alt="Fish Jam Fever screenshot 1" loading="lazy">
+                                <img src="images/games/fish-jam-fever-2.webp" alt="Fish Jam Fever screenshot 2" loading="lazy">
+                                <img src="images/games/fish-jam-fever-3.webp" alt="Fish Jam Fever screenshot 3" loading="lazy">
+                        </div>
+                        <div class="title-info">
+                            <h4>Fish Jam Fever</h4>
+                            <p class="label"><span data-i18n="titles.genre.fish-jam-fever">Fish-sorting puzzle</span> · 500K+ <span data-i18n="titles.downloads">downloads</span></p>
+                            <p class="pixel title-sub" data-i18n="titles.did">What I did</p>
+                            <ul>
+                                <li>[What you did on this game]</li>
+                                <li>[e.g. levels designed, level range, features]</li>
+                            </ul>
+                            <div class="actions">
+                                <a href="https://play.google.com/store/apps/details?id=com.puzzle.fish.jam.fever" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-gold"><i class="fa-brands fa-google-play"></i> Google Play</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="title-panel" id="panel-game5" role="region" aria-labelledby="tab-game5" hidden>
+                        <div class="title-info">
+                            <h4>[Game 5]</h4>
+                            <p class="label"><span>[Genre]</span> · <span data-i18n="titles.removed">No longer available</span></p>
+                            <p class="pixel title-sub" data-i18n="titles.did">What I did</p>
+                            <ul>
+                                <li>[What you did on this game]</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
                 <article class="quest done">
                     <img src="images/percas-game-studio-logo.png" alt="Percas Game Studio logo" class="quest-logo">
                     <div class="quest-main">
@@ -331,6 +445,7 @@
     </footer>
 
     <script src="lang.js"></script>
+    <script src="titles.js"></script>
 </body>
 
 </html>
