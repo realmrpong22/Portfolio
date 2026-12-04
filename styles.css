@@ -1943,3 +1943,7 @@ li::marker {
   max-width: 360px;
   margin: 0;
 }
+
+.pdec dd p + p {
+  margin-top: 10px;
+}

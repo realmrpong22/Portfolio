@@ -94,7 +94,7 @@
     'case.title': 'Áp dụng level curve của một game top chart cho Catdom',
     'case.bug': 'Phân tích 100 level đầu của Block Out: nhịp độ khó, lời giải tuyến tính và level chia phase.',
     'case.change': 'Chuyển thành quy tắc cho 75 level đầu của Catdom; tôi thiết kế level 31–40.',
-    'case.result': 'Đã thử nghiệm qua A/B test.',
+    'case.result': 'Đã A/B test, kết quả chưa rõ ràng. Bài học: điều chỉnh game tham khảo cho phù hợp, không sao chép.',
     'case.read': 'Xem case study',
     'case.caption': 'Catdom level 1–75: cứ 5 level có 1 level khó',
 
