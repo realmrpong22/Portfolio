@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Level design case study: applying a top-chart puzzle game's level curve to Catdom. By Do Xuan Phong, game designer.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Catdom level curve case study">
+    <meta property="og:description" content="Analysing Block Out's level design and applying it to Catdom's first 75 levels.">
+    <meta property="og:image" content="https://realmrpong22.github.io/Portfolio/images/case/catdom-34-1.webp">
+    <meta property="og:url" content="https://realmrpong22.github.io/Portfolio/projects/catdom-case-study.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%2310121A'/><rect x='2' y='2' width='12' height='12' fill='none' stroke='%23E8B44A' stroke-width='2'/><rect x='6' y='6' width='4' height='4' fill='%23E8B44A'/></svg>">
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Catdom Case Study | Do Xuan Phong</title>
+</head>
+
+<body>
+<!--
+  Text in [square brackets] (class="todo") is still to write or confirm.
+  Never link the internal level sheet: it has colleagues' names and level IDs.
+  The curve chart is generated from the difficulty tags only.
+-->
+
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="../index.html" class="brand">Do Xuan Phong</a>
+            <nav class="topnav" aria-label="Sections">
+                <a href="../index.html#experience">Experience</a>
+                <a href="../index.html#projects">Projects</a>
+                <a href="../index.html#case">Case study</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+            <div class="topbar-right">
+                <div class="social">
+                    <a href="https://linkedin.com/in/phong-do-433385311/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://dxphong22.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fa-brands fa-itch-io"></i></a>
+                    <a href="https://github.com/phongdx22" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="project-page">
+
+        <header class="case-head">
+            <span class="bd-kicker">Level design case study</span>
+            <h1>Borrowing a top-chart level curve for Catdom</h1>
+            <p class="case-lead">I broke down the first 100 levels of Block Out, a top-charting colour-sort puzzle, and turned what I found into level design rules for Catdom. The team rebuilt Catdom's first 75 levels on that curve for an A/B test, and I designed levels 31–40.</p>
+        </header>
+
+        <section class="project-info-section">
+            <div class="project-info-grid">
+                <div class="info-left">
+                    <nav class="bd-jump" aria-label="Sections">
+                        <a href="#reference"><span class="label">01</span><span class="name">The reference</span><span class="sub">What Block Out does</span></a>
+                        <a href="#apply"><span class="label">02</span><span class="name">Applying it</span><span class="sub">The curve and the rules</span></a>
+                        <a href="#block"><span class="label">03</span><span class="name">My levels</span><span class="sub">Levels 31–40</span></a>
+                    </nav>
+                </div>
+                <div class="info-right">
+                    <div class="info-block"><h3>Game</h3><p>Catdom · XGame Studio · 1M+ downloads</p></div>
+                    <div class="info-block"><h3>My part</h3><p>Reference analysis, levels 31–40</p></div>
+                    <div class="info-block"><h3>Reference</h3><p>Block Out (Grand Games), levels 1–100</p></div>
+                    <div class="info-block"><h3>Status</h3><p>Tested in an A/B test</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 01 REFERENCE -->
+        <section class="bd" id="reference">
+            <span class="bd-kicker">01</span>
+            <h2 class="section-title">What Block Out does</h2>
+
+            <div class="finding-grid">
+                <article class="finding">
+                    <h3>A fixed rhythm</h3>
+                    <p>From level 10, a hard level every 5 levels: hard on levels ending in 4, super hard on levels ending in 9. A new blocker arrives right after each peak, followed by easy levels to get used to it.</p>
+                    <p class="finding-why">Long-term players learn the rhythm and always get four breathers before the next spike.</p>
+                </article>
+                <article class="finding">
+                    <h3>Linear solutions</h3>
+                    <p>Boards are packed full or nearly full, with one valid opening move. Most levels have one way through, so every move feels necessary.</p>
+                    <p class="finding-why">Hard levels are hard because of the number of moves under time pressure, not because the answer is hidden.</p>
+                </article>
+                <article class="finding">
+                    <h3>Ordered doors</h3>
+                    <p>Numbered Ice Doors open in a set order: clearing enough blocks opens door 1, then 2, then 3. The designer's intended route becomes something the player can read.</p>
+                </article>
+                <article class="finding">
+                    <h3>Phases</h3>
+                    <p>Shutters lock part of the board until enough blocks are cleared, splitting a big level into mini-levels. Combined with Ice Doors, the route through a level is always clear.</p>
+                </article>
+            </div>
+
+            <article class="bd-topic">
+                <h3>Difficulty standards I pulled out</h3>
+                <div class="table-scroll">
+                    <table class="bd-table grid3">
+                        <thead><tr><th></th><th>Normal</th><th>Hard</th><th>Super hard</th></tr></thead>
+                        <tbody>
+                            <tr><th>Blockers</th><td>1–2 types</td><td>2–4 types, with Ice Door + Shutter</td><td>3–6 types, with Ice Door + Shutter</td></tr>
+                            <tr><th>Grid</th><td>Small–medium (4×6 – 7×9)</td><td>Medium–large (7×9 – 7×10)</td><td>Large (7×9 – 7×12)</td></tr>
+                            <tr><th>Blocks</th><td>10–30, simple (1×1, 1×2)</td><td>25–40, some harder shapes</td><td>30–40, more harder shapes</td></tr>
+                            <tr><th>Time</th><td>Plenty to spare (~180 s)</td><td>Less to spare (~120 s)</td><td>Cleared close to the limit (~100–120 s)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+        </section>
+
+        <!-- 02 APPLY -->
+        <section class="bd" id="apply">
+            <span class="bd-kicker">02</span>
+            <h2 class="section-title">Applying it to Catdom</h2>
+
+            <article class="bd-topic">
+                <h3>The curve: levels 1–75</h3>
+                <figure class="curve-fig">
+                    <div class="curve-scroll"><svg class="curve" viewBox="0 0 900 250" role="img" aria-labelledby="curve-title curve-desc">
+                    <title id="curve-title">Catdom levels 1–75 on the Block Out-style curve</title>
+                    <desc id="curve-desc">Bar height is the difficulty tag. From level 14, every level ending in 4 is hard and every level ending in 9 is super hard; new blockers arrive at levels 6, 10, 15, 20, 35, 50 and 65. Levels 31–40 are highlighted as my block.</desc>
+                    <rect x="376.4" y="52" width="114.1" height="158" class="c-band"/>
+                    <text x="433.5" y="240" class="c-band-label" text-anchor="middle">My block (31–40)</text>
+                    <line x1="34" x2="890" y1="159.3" y2="159.3" class="c-grid"/>
+                    <line x1="34" x2="890" y1="108.7" y2="108.7" class="c-grid"/>
+                    <line x1="34" x2="890" y1="58.0" y2="58.0" class="c-grid"/>
+                    <line x1="34" x2="890" y1="210" y2="210" class="c-axis"/>
+                    <rect x="35.0" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 1 · Normal</title></rect>
+                    <text x="39.7" y="224" class="c-tickl" text-anchor="middle">1</text>
+                    <rect x="46.4" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 2 · Normal</title></rect>
+                    <rect x="57.8" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 3 · Normal</title></rect>
+                    <rect x="69.2" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 4 · Normal</title></rect>
+                    <rect x="80.7" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 5 · Normal</title></rect>
+                    <rect x="92.1" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 6 · Normal · new blocker: box cat</title></rect>
+                    <line x1="96.8" x2="96.8" y1="22" y2="156.3" class="c-tick"/>
+                    <text x="96.8" y="18" class="c-unlock" text-anchor="middle">Box cat · 6</text>
+                    <rect x="103.5" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 7 · Normal</title></rect>
+                    <rect x="114.9" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 8 · Normal</title></rect>
+                    <rect x="126.3" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 9 · Normal</title></rect>
+                    <rect x="137.7" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 10 · Normal · new blocker: ice hole</title></rect>
+                    <line x1="142.4" x2="142.4" y1="38" y2="156.3" class="c-tick"/>
+                    <text x="142.4" y="34" class="c-unlock" text-anchor="middle">Ice hole · 10</text>
+                    <text x="142.4" y="224" class="c-tickl" text-anchor="middle">10</text>
+                    <rect x="149.1" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 11 · Normal</title></rect>
+                    <rect x="160.5" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 12 · Normal</title></rect>
+                    <rect x="172.0" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 13 · Normal</title></rect>
+                    <rect x="183.4" y="108.7" width="9.4" height="101.3" rx="2" fill="#C4912F"><title>Level 14 · Hard</title></rect>
+                    <rect x="194.8" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 15 · Normal · new blocker: tunnel</title></rect>
+                    <line x1="199.5" x2="199.5" y1="22" y2="156.3" class="c-tick"/>
+                    <text x="199.5" y="18" class="c-unlock" text-anchor="middle">Tunnel · 15</text>
+                    <rect x="206.2" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 16 · Normal</title></rect>
+                    <rect x="217.6" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 17 · Normal</title></rect>
+                    <rect x="229.0" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 18 · Normal</title></rect>
+                    <rect x="240.4" y="58.0" width="9.4" height="152.0" rx="2" fill="#F5D38A"><title>Level 19 · Super hard</title></rect>
+                    <rect x="251.9" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 20 · Normal · new blocker: curtain</title></rect>
+                    <line x1="256.6" x2="256.6" y1="38" y2="156.3" class="c-tick"/>
+                    <text x="256.6" y="34" class="c-unlock" text-anchor="middle">Curtain · 20</text>
+                    <text x="256.6" y="224" class="c-tickl" text-anchor="middle">20</text>
+                    <rect x="263.3" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 21 · Normal</title></rect>
+                    <rect x="274.7" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 22 · Normal</title></rect>
+                    <rect x="286.1" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 23 · Normal</title></rect>
+                    <rect x="297.5" y="108.7" width="9.4" height="101.3" rx="2" fill="#C4912F"><title>Level 24 · Hard</title></rect>
+                    <rect x="308.9" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 25 · Normal</title></rect>
+                    <rect x="320.3" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 26 · Normal</title></rect>
+                    <rect x="331.7" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 27 · Normal</title></rect>
+                    <rect x="343.2" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 28 · Normal</title></rect>
+                    <rect x="354.6" y="58.0" width="9.4" height="152.0" rx="2" fill="#F5D38A"><title>Level 29 · Super hard</title></rect>
+                    <rect x="366.0" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 30 · Normal</title></rect>
+                    <text x="370.7" y="224" class="c-tickl" text-anchor="middle">30</text>
+                    <rect x="377.4" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 31 · Normal</title></rect>
+                    <rect x="388.8" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 32 · Normal</title></rect>
+                    <rect x="400.2" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 33 · Normal</title></rect>
+                    <rect x="411.6" y="108.7" width="9.4" height="101.3" rx="2" fill="#C4912F"><title>Level 34 · Hard</title></rect>
+                    <rect x="423.1" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 35 · Normal · new blocker: generator</title></rect>
+                    <line x1="427.8" x2="427.8" y1="22" y2="156.3" class="c-tick"/>
+                    <text x="427.8" y="18" class="c-unlock" text-anchor="middle">Generator · 35</text>
+                    <rect x="434.5" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 36 · Normal</title></rect>
+                    <rect x="445.9" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 37 · Normal</title></rect>
+                    <rect x="457.3" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 38 · Normal</title></rect>
+                    <rect x="468.7" y="58.0" width="9.4" height="152.0" rx="2" fill="#F5D38A"><title>Level 39 · Super hard</title></rect>
+                    <rect x="480.1" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 40 · Normal</title></rect>
+                    <text x="484.8" y="224" class="c-tickl" text-anchor="middle">40</text>
+                    <rect x="491.5" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 41 · Normal</title></rect>
+                    <rect x="502.9" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 42 · Normal</title></rect>
+                    <rect x="514.4" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 43 · Normal</title></rect>
+                    <rect x="525.8" y="108.7" width="9.4" height="101.3" rx="2" fill="#C4912F"><title>Level 44 · Hard</title></rect>
+                    <rect x="537.2" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 45 · Normal</title></rect>
+                    <rect x="548.6" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 46 · Normal</title></rect>
+                    <rect x="560.0" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 47 · Normal</title></rect>
+                    <rect x="571.4" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 48 · Normal</title></rect>
+                    <rect x="582.8" y="58.0" width="9.4" height="152.0" rx="2" fill="#F5D38A"><title>Level 49 · Super hard</title></rect>
+                    <rect x="594.3" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 50 · Normal · new blocker: strict hole</title></rect>
+                    <line x1="599.0" x2="599.0" y1="38" y2="156.3" class="c-tick"/>
+                    <text x="599.0" y="34" class="c-unlock" text-anchor="middle">Strict hole · 50</text>
+                    <text x="599.0" y="224" class="c-tickl" text-anchor="middle">50</text>
+                    <rect x="605.7" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 51 · Normal</title></rect>
+                    <rect x="617.1" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 52 · Normal</title></rect>
+                    <rect x="628.5" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 53 · Normal</title></rect>
+                    <rect x="639.9" y="108.7" width="9.4" height="101.3" rx="2" fill="#C4912F"><title>Level 54 · Hard</title></rect>
+                    <rect x="651.3" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 55 · Normal</title></rect>
+                    <rect x="662.7" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 56 · Normal</title></rect>
+                    <rect x="674.1" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 57 · Normal</title></rect>
+                    <rect x="685.6" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 58 · Normal</title></rect>
+                    <rect x="697.0" y="58.0" width="9.4" height="152.0" rx="2" fill="#F5D38A"><title>Level 59 · Super hard</title></rect>
+                    <rect x="708.4" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 60 · Normal</title></rect>
+                    <text x="713.1" y="224" class="c-tickl" text-anchor="middle">60</text>
+                    <rect x="719.8" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 61 · Normal</title></rect>
+                    <rect x="731.2" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 62 · Normal</title></rect>
+                    <rect x="742.6" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 63 · Normal</title></rect>
+                    <rect x="754.0" y="108.7" width="9.4" height="101.3" rx="2" fill="#C4912F"><title>Level 64 · Hard</title></rect>
+                    <rect x="765.5" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 65 · Normal · new blocker: lift</title></rect>
+                    <line x1="770.2" x2="770.2" y1="22" y2="156.3" class="c-tick"/>
+                    <text x="770.2" y="18" class="c-unlock" text-anchor="middle">Lift · 65</text>
+                    <rect x="776.9" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 66 · Normal</title></rect>
+                    <rect x="788.3" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 67 · Normal</title></rect>
+                    <rect x="799.7" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 68 · Normal</title></rect>
+                    <rect x="811.1" y="58.0" width="9.4" height="152.0" rx="2" fill="#F5D38A"><title>Level 69 · Super hard</title></rect>
+                    <rect x="822.5" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 70 · Normal</title></rect>
+                    <text x="827.2" y="224" class="c-tickl" text-anchor="middle">70</text>
+                    <rect x="833.9" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 71 · Normal</title></rect>
+                    <rect x="845.3" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 72 · Normal</title></rect>
+                    <rect x="856.8" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 73 · Normal</title></rect>
+                    <rect x="868.2" y="108.7" width="9.4" height="101.3" rx="2" fill="#C4912F"><title>Level 74 · Hard</title></rect>
+                    <rect x="879.6" y="159.3" width="9.4" height="50.7" rx="2" fill="#4E5464"><title>Level 75 · Normal</title></rect>
+                    </svg></div>
+                    <figcaption>
+                        <span class="key"><i style="background:#4E5464"></i>Normal</span>
+                        <span class="key"><i style="background:#C4912F"></i>Hard</span>
+                        <span class="key"><i style="background:#F5D38A"></i>Super hard</span>
+                        <span class="key-note">Labels mark where each new blocker arrives. Hover a bar for the level.</span>
+                    </figcaption>
+                </figure>
+            </article>
+
+            <div class="finding-grid">
+                <article class="finding">
+                    <h3>What carried over</h3>
+                    <ul>
+                        <li>The rhythm: hard on x4, super hard on x9, new blockers after a peak.</li>
+                        <li>Curtain works like Shutter and splits a level into phases.</li>
+                        <li>Numbered ice holes order the route like Ice Doors.</li>
+                    </ul>
+                </article>
+                <article class="finding">
+                    <h3>What didn't carry over</h3>
+                    <ul>
+                        <li>In Catdom, a 1×1 block takes two cells to clear a cat, not one, so linear levels came out easier than in Block Out.</li>
+                        <li>Block Out can use many same-colour blocks safely; in Catdom that risks stuck states, so we needed varied colours (or the Butterfly blocker).</li>
+                        <li>Catdom's difficulty came from finding a hidden bottleneck. A linear level shows the route, so the challenge has to come from elsewhere, e.g. counters like Curtain's.</li>
+                    </ul>
+                </article>
+                <article class="finding">
+                    <h3>A risk I flagged</h3>
+                    <p>Generator and Lift add blocks while the player is playing. Every other blocker opens when the designer planned it, so the designer controls the board state; these two don't, which makes stuck states hard to test for. My recommendation: limit where they can spawn, or test their edge cases thoroughly.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 03 MY BLOCK -->
+        <section class="bd" id="block">
+            <span class="bd-kicker">03</span>
+            <h2 class="section-title">My levels: 31–40</h2>
+
+            <article class="bd-topic">
+                <h3>The block at a glance</h3>
+                <div class="table-scroll">
+                    <table class="bd-table block-table">
+                        <thead><tr><th>Level</th><th>Tag</th><th>Role in the block</th></tr></thead>
+                        <tbody>
+                            <tr><td>31–32</td><td>Normal</td><td>Warm-up with known blockers</td></tr>
+                            <tr><td>33</td><td>Normal</td><td>Short breather before the spike</td></tr>
+                            <tr class="hl"><td>34</td><td>Hard</td><td>First spike: curtains split the level into phases</td></tr>
+                            <tr class="hl"><td>35</td><td>Normal</td><td>New blocker: Generator, taught on its own with a long timer</td></tr>
+                            <tr><td>36</td><td>Normal</td><td>Short repeat of Generator</td></tr>
+                            <tr class="hl"><td>37</td><td>Normal</td><td>Generator mixed with known blockers for the first time</td></tr>
+                            <tr><td>38</td><td>Normal</td><td>Practice with the same mix</td></tr>
+                            <tr class="hl"><td>39</td><td>Super hard</td><td>Peak: every blocker of the block, longest timer</td></tr>
+                            <tr><td>40</td><td>Normal</td><td>Release after the peak</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+
+            <!-- Level 34 -->
+            <article class="bd-topic">
+                <h3>Level 34 · Hard · a level in three phases</h3>
+                <div class="stages">
+                    <figure><img src="../images/case/catdom-34-1.webp" alt="Level 34 at the start: two curtains, counting 2 and 6, cover the top of the board; only the bottom rows are playable" width="577" height="709" loading="lazy"><figcaption>1 · Start: only the bottom rows are open</figcaption></figure>
+                    <figure><img src="../images/case/catdom-34-2.webp" alt="Level 34 mid-way: the left curtain has opened onto a tight cluster of cats; the right curtain now counts 4" width="565" height="705" loading="lazy"><figcaption>2 · The left curtain opens</figcaption></figure>
+                    <figure><img src="../images/case/catdom-34-3.webp" alt="Level 34 late: both curtains open and the whole board is in play" width="589" height="706" loading="lazy"><figcaption>3 · The whole board is in play</figcaption></figure>
+                </div>
+                <dl class="pdec cols">
+                    <div><dt>How it works</dt><dd>Two curtains and four numbered ice holes. Every hole or box cleared takes 1 off each counter, so the board opens in a fixed order.</dd></div>
+                    <div><dt>Where the difficulty is</dt><dd>The player only ever sees part of the board, but still has to find the right placement of holes to clear it bit by bit and reveal the next section.</dd></div>
+                    <div><dt>From Block Out</dt><dd>Phases through Shutter (Curtain here) and an ordered route through numbered doors (ice holes here).</dd></div>
+                    <div><dt>Why it's my favourite</dt><dd>It's properly difficult and still shows linear progression clearly.</dd></div>
+                </dl>
+            </article>
+
+            <!-- Level 35 -->
+            <article class="bd-topic">
+                <h3>Level 35 · Normal · introducing Generator</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Intent</dt><dd class="todo">[Why Generator is the only blocker here, and why the long timer]</dd></div>
+                        <div><dt>Generator risk</dt><dd class="todo">[How you kept this level from getting stuck, given the risk above]</dd></div>
+                    </dl>
+                    <figure class="media-slot tall"><span>Screenshot: level 35</span></figure>
+                </div>
+            </article>
+
+            <!-- Level 37 -->
+            <article class="bd-topic">
+                <h3>Level 37 · Normal · first mix</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Intent</dt><dd class="todo">[How Generator combines with the blockers the player already knows]</dd></div>
+                    </dl>
+                    <figure class="media-slot tall"><span>Screenshot: level 37</span></figure>
+                </div>
+            </article>
+
+            <!-- Level 39 -->
+            <article class="bd-topic">
+                <h3>Level 39 · Super hard · the peak</h3>
+                <div class="bd-grid">
+                    <dl class="pdec">
+                        <div><dt>Intent</dt><dd class="todo">[What makes it the hardest of the block, and why it gets the longest timer]</dd></div>
+                    </dl>
+                    <figure class="media-slot tall"><span>Screenshot: level 39</span></figure>
+                </div>
+            </article>
+        </section>
+
+        <!-- OUTCOME -->
+        <section class="bd" id="outcome">
+            <span class="bd-kicker">04</span>
+            <h2 class="section-title">Outcome and what I'd do differently</h2>
+            <article class="bd-topic">
+                <dl class="pdec">
+                    <div><dt>Outcome</dt><dd class="todo">[e.g. "The new curve ran as an A/B test against the existing levels. The results weren't conclusive, and the variant wasn't adopted."]</dd></div>
+                    <div><dt>What I'd do differently</dt><dd class="todo">[2–3 points, e.g. agree the success metric before the test starts; change one thing at a time]</dd></div>
+                </dl>
+            </article>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
