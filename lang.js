@@ -36,7 +36,7 @@
 
     'embers.art': 'Ảnh chụp và GIF sắp ra mắt',
     'embers.tag': 'Nổi bật · Đang phát triển',
-    'embers.pitch': 'Tactics RPG với địa hình sống: tướng kích hoạt Ley Seal để dẫn nước tràn kênh, châm lửa lan dần hoặc mọc rừng, và mọi thay đổi đều được xem trước khi xác nhận. Banner gacha mang lại cách mới để giải bản đồ, không phải sức mạnh thuần túy.',
+    'embers.pitch': 'Tactics RPG với địa hình sống: tướng kích hoạt Ley Seal để dẫn nước tràn kênh, châm lửa lan dần hoặc mọc rừng, và người chơi thấy trước chính xác ô nào sẽ thay đổi trước khi dùng. Banner gacha mang lại cách mới để giải bản đồ, không phải sức mạnh thuần túy.',
     'embers.genre': 'Thể loại: Tactics RPG có gacha',
     'embers.role': 'Vai trò: Solo designer',
     'embers.engine': 'Engine: Unity 6',
