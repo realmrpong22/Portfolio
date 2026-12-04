@@ -28,16 +28,20 @@
         <div class="topbar-inner">
             <a href="../index.html" class="brand">Do Xuan Phong</a>
             <nav class="topnav" aria-label="Sections">
-                <a href="../index.html#experience">Experience</a>
-                <a href="../index.html#projects">Projects</a>
-                <a href="../index.html#case">Case study</a>
-                <a href="../index.html#contact">Contact</a>
+                <a data-i18n="nav.experience" href="../index.html#experience">Experience</a>
+                <a data-i18n="nav.projects" href="../index.html#projects">Projects</a>
+                <a data-i18n="nav.case" href="../index.html#case">Case study</a>
+                <a data-i18n="nav.contact" href="../index.html#contact">Contact</a>
             </nav>
             <div class="topbar-right">
                 <div class="social">
                     <a href="https://linkedin.com/in/phong-do-433385311/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                     <a href="https://dxphong22.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fa-brands fa-itch-io"></i></a>
                     <a href="https://github.com/phongdx22" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="vi" aria-pressed="false">VI</button>
                 </div>
             </div>
         </div>
@@ -51,34 +55,34 @@
             </div>
 
             <div class="hero-overlay">
-                <h1>The One After</h1>
-                <p>Turn-based Boss Rush • Unity • C#</p>
+                <h1 data-i18n="p.1">The One After</h1>
+                <p data-i18n="p.2">Turn-based Boss Rush • Unity • C#</p>
             </div>
         </section>
 
         <section class="project-webgl-section">
-            <h2>Play the Alpha Build</h2>
+            <h2 data-i18n="p.3">Play the Alpha Build</h2>
 
             <div id="game-container" class="game-aspect-ratio-box">
 
                 <div class="game-placeholder">
                     <img src="../images/The One After.png" alt="The One After Menu">
                     <button class="play-btn" onclick="startLoading()">
-                        <i class="fa-solid fa-play"></i> Play in Browser
+                        <i class="fa-solid fa-play"></i> <span data-i18n="play.btn">Play in Browser</span>
                     </button>
-                    <span class="desktop-note">Best played on desktop</span>
+                    <span class="desktop-note" data-i18n="play.desktop">Best played on desktop</span>
                 </div>
 
             </div>
 
             <div class="game-footer">
                 <div class="game-controls-hint">
-                    <span><i class="fa-solid fa-keyboard"></i> A/D or ←/→ to Dodge</span>
-                    <span><i class="fa-solid fa-keyboard"></i> Space to Attack / Select</span>
+                    <span><i class="fa-solid fa-keyboard"></i> <span data-i18n="ctrl.1">A/D or ←/→ to Dodge</span></span>
+                    <span><i class="fa-solid fa-keyboard"></i> <span data-i18n="ctrl.2">Space to Attack / Select</span></span>
                 </div>
 
                 <button class="fullscreen-btn" onclick="toggleFullscreen()" disabled>
-                    <i class="fa-solid fa-expand"></i> Fullscreen
+                    <i class="fa-solid fa-expand"></i> <span data-i18n="play.full">Fullscreen</span>
                 </button>
             </div>
         </section>
@@ -95,50 +99,50 @@
 
         <section class="project-info-section">
 
-            <h2 class="section-title">Overview</h2>
+            <h2 data-i18n="p.4" class="section-title">Overview</h2>
 
             <div class="project-info-grid">
 
                 <!-- LEFT -->
                 <div class="info-left">
-                    <p>
+                    <p data-i18n="p.5">
                         The One After is a turn-based boss fight game developed in 48 hours for a game jam,
                         centered around a single evolving encounter. The player faces one powerful boss,
                         learning its patterns and adapting across repeated attempts.
                     </p>
 
-                    <p>
+                    <p data-i18n="p.6">
                         The design focuses on iterative mastery, where each defeat contributes to a deeper
                         understanding of the boss mechanics, creating a progression system built around player knowledge
                         rather than traditional upgrades.
                     </p>
 
-                    <h3 class="subheading">Gameplay</h3>
+                    <h3 data-i18n="p.7" class="subheading">Gameplay</h3>
 
                     <ul class="gameplay-list">
-                        <li>Turn-based combat against a single boss encounter</li>
-                        <li>QTE-based dodge system requiring timing and reaction</li>
-                        <li>Boss gains new mechanics and weaknesses after each player defeat</li>
-                        <li>Pattern recognition and adaptation as core progression</li>
-                        <li>Short, repeatable runs designed for rapid iteration</li>
+                        <li data-i18n="p.8">Turn-based combat against a single boss encounter</li>
+                        <li data-i18n="p.9">QTE-based dodge system requiring timing and reaction</li>
+                        <li data-i18n="p.10">Boss gains new mechanics and weaknesses after each player defeat</li>
+                        <li data-i18n="p.11">Pattern recognition and adaptation as core progression</li>
+                        <li data-i18n="p.12">Short, repeatable runs designed for rapid iteration</li>
                     </ul>
                 </div>
 
                 <!-- RIGHT -->
                 <div class="info-right">
                     <div class="info-block">
-                        <h3>Engine</h3>
-                        <p>Unity 2023.2.20f1</p>
+                        <h3 data-i18n="p.13">Engine</h3>
+                        <p data-i18n="p.14">Unity 2023.2.20f1</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Language</h3>
-                        <p>C#</p>
+                        <h3 data-i18n="p.15">Language</h3>
+                        <p data-i18n="p.16">C#</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Role</h3>
-                        <p>Game Designer<br>Developer</p>
+                        <h3 data-i18n="p.17">Role</h3>
+                        <p data-i18n="p.18">Game Designer<br>Developer</p>
                     </div>
                 </div>
 
@@ -151,14 +155,14 @@
             <div class="project-content">
                 <div class="project-split">
                     <div class="text">
-                        <h2>Design Breakdown</h2>
-                        <p>
+                        <h2 data-i18n="p.19">Design Breakdown</h2>
+                        <p data-i18n="p.20">
                             The core concept revolves around transforming failure into progression. Instead of
                             traditional leveling systems, the game evolves by expanding the boss’s behavior after
                             each defeat, encouraging players to learn and adapt rather than grind.
                         </p>
 
-                        <p>
+                        <p data-i18n="p.21">
                             The QTE dodge system adds a real-time layer to the turn-based structure, creating tension
                             between planning and execution. This hybrid approach keeps encounters engaging while
                             maintaining clarity in player decision-making.
@@ -181,34 +185,34 @@
                     </div>
 
                     <div class="text">
-                        <h2>Systems Design</h2>
-                        <h3>Combat System</h3>
+                        <h2 data-i18n="p.22">Systems Design</h2>
+                        <h3 data-i18n="p.23">Combat System</h3>
                         <ul>
-                            <li>Turn-based combat loop with player actions and boss responses</li>
-                            <li>QTE-based dodge mechanic integrated into enemy attacks</li>
-                            <li>Clear telegraphing of boss actions to support player learning</li>
+                            <li data-i18n="p.24">Turn-based combat loop with player actions and boss responses</li>
+                            <li data-i18n="p.25">QTE-based dodge mechanic integrated into enemy attacks</li>
+                            <li data-i18n="p.26">Clear telegraphing of boss actions to support player learning</li>
                         </ul>
 
-                        <h3>Boss Design</h3>
+                        <h3 data-i18n="p.27">Boss Design</h3>
                         <ul>
-                            <li>Single boss encounter with evolving behavior patterns</li>
-                            <li>New weaknesses and mechanics introduced after each player defeat</li>
-                            <li>Designed to encourage pattern recognition and iterative mastery</li>
+                            <li data-i18n="p.28">Single boss encounter with evolving behavior patterns</li>
+                            <li data-i18n="p.29">New weaknesses and mechanics introduced after each player defeat</li>
+                            <li data-i18n="p.30">Designed to encourage pattern recognition and iterative mastery</li>
                         </ul>
 
-                        <h3>UI & Presentation</h3>
+                        <h3 data-i18n="p.31">UI & Presentation</h3>
                         <ul>
-                            <li>Designed and implemented combat UI for turn-based interactions</li>
-                            <li>Clear feedback for player actions and incoming attacks</li>
-                            <li>Lightweight interface optimized for rapid game jam development</li>
+                            <li data-i18n="p.32">Designed and implemented combat UI for turn-based interactions</li>
+                            <li data-i18n="p.33">Clear feedback for player actions and incoming attacks</li>
+                            <li data-i18n="p.34">Lightweight interface optimized for rapid game jam development</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
         <nav class="project-nav" aria-label="More projects">
-            <a href="kingdom-and-heroes.html"><span class="label">← Previous project</span><span class="name">Kingdom and Heroes</span></a>
-            <a href="echoes-of-the-depths.html" class="next"><span class="label">Next project →</span><span class="name">Echoes of the Depths</span></a>
+            <a href="kingdom-and-heroes.html"><span data-i18n="p.35" class="label">← Previous project</span><span data-i18n="p.36" class="name">Kingdom and Heroes</span></a>
+            <a href="echoes-of-the-depths.html" class="next"><span data-i18n="p.37" class="label">Next project →</span><span data-i18n="p.38" class="name">Echoes of the Depths</span></a>
         </nav>
     </main>
 
@@ -233,6 +237,8 @@
         }
     </script>
 
+    <script src="../i18n/the-one-after.vi.js"></script>
+    <script src="../lang.js"></script>
 </body>
 
 </html>

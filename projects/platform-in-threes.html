@@ -26,16 +26,20 @@
         <div class="topbar-inner">
             <a href="../index.html" class="brand">Do Xuan Phong</a>
             <nav class="topnav" aria-label="Sections">
-                <a href="../index.html#experience">Experience</a>
-                <a href="../index.html#projects">Projects</a>
-                <a href="../index.html#case">Case study</a>
-                <a href="../index.html#contact">Contact</a>
+                <a data-i18n="nav.experience" href="../index.html#experience">Experience</a>
+                <a data-i18n="nav.projects" href="../index.html#projects">Projects</a>
+                <a data-i18n="nav.case" href="../index.html#case">Case study</a>
+                <a data-i18n="nav.contact" href="../index.html#contact">Contact</a>
             </nav>
             <div class="topbar-right">
                 <div class="social">
                     <a href="https://linkedin.com/in/phong-do-433385311/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                     <a href="https://dxphong22.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fa-brands fa-itch-io"></i></a>
                     <a href="https://github.com/phongdx22" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="vi" aria-pressed="false">VI</button>
                 </div>
             </div>
         </div>
@@ -49,16 +53,16 @@
             </div>
 
             <div class="hero-overlay">
-                <h1>Platform in Threes</h1>
-                <p>Character Possession Puzzle • Unreal Engine 5 • Blueprints</p>
+                <h1 data-i18n="p.1">Platform in Threes</h1>
+                <p data-i18n="p.2">Character Possession Puzzle • Unreal Engine 5 • Blueprints</p>
             </div>
         </section>
 
         <section class="project-info-simple">
             <div class="simple-container">
 
-                <h2>Project Overview</h2>
-                <p>
+                <h2 data-i18n="p.3">Project Overview</h2>
+                <p data-i18n="p.4">
                     Platform in Threes is a puzzle-platformer built in Unreal Engine 5 that centers on a
                     <strong>Possession Mechanic</strong>. To progress, players must strategically switch control
                     between three distinct characters, each possessing unique physical properties and abilities
@@ -66,17 +70,17 @@
                 </p>
 
                 <div class="detail-column">
-                    <h3>Project Highlights</h3>
+                    <h3 data-i18n="p.5">Project Highlights</h3>
                     <ul>
-                        <li><strong>Possession System:</strong> Developed a character-swapping framework using the
+                        <li data-i18n="p.6"><strong>Possession System:</strong> Developed a character-swapping framework using the
                             "Possess" logic in UE5 to transfer player input between different pawns.</li>
-                        <li><strong>Unique Character Classes:</strong> Designed three distinct character archetypes with
+                        <li data-i18n="p.7"><strong>Unique Character Classes:</strong> Designed three distinct character archetypes with
                             varying jump heights, movement speeds, and weights.</li>
-                        <li><strong>Level Interactivity:</strong> Created puzzles that require the combined efforts of
+                        <li data-i18n="p.8"><strong>Level Interactivity:</strong> Created puzzles that require the combined efforts of
                             all three characters, emphasizing teamwork and sequential problem-solving.</li>
-                        <li><strong>Camera & UI Management:</strong> Implemented a dynamic camera transition system to
+                        <li data-i18n="p.9"><strong>Camera & UI Management:</strong> Implemented a dynamic camera transition system to
                             smooth the visual jump between controlled characters.</li>
-                        <li><strong>Blueprint Scripting:</strong> Built the entire game logic using Unreal’s Blueprint
+                        <li data-i18n="p.10"><strong>Blueprint Scripting:</strong> Built the entire game logic using Unreal’s Blueprint
                             system, focusing on clean communication between Actors.</li>
                     </ul>
                 </div>
@@ -84,11 +88,13 @@
             </div>
         </section>
         <nav class="project-nav" aria-label="More projects">
-            <a href="animal-matching.html"><span class="label">← Previous project</span><span class="name">Animal Matching</span></a>
-            <a href="kingdom-and-heroes.html" class="next"><span class="label">Next project →</span><span class="name">Kingdom and Heroes</span></a>
+            <a href="animal-matching.html"><span data-i18n="p.11" class="label">← Previous project</span><span data-i18n="p.12" class="name">Animal Matching</span></a>
+            <a href="kingdom-and-heroes.html" class="next"><span data-i18n="p.13" class="label">Next project →</span><span data-i18n="p.14" class="name">Kingdom and Heroes</span></a>
         </nav>
     </main>
 
+    <script src="../i18n/platform-in-threes.vi.js"></script>
+    <script src="../lang.js"></script>
 </body>
 
 </html>

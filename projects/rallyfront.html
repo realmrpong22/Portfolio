@@ -28,16 +28,20 @@
         <div class="topbar-inner">
             <a href="../index.html" class="brand">Do Xuan Phong</a>
             <nav class="topnav" aria-label="Sections">
-                <a href="../index.html#experience">Experience</a>
-                <a href="../index.html#projects">Projects</a>
-                <a href="../index.html#case">Case study</a>
-                <a href="../index.html#contact">Contact</a>
+                <a data-i18n="nav.experience" href="../index.html#experience">Experience</a>
+                <a data-i18n="nav.projects" href="../index.html#projects">Projects</a>
+                <a data-i18n="nav.case" href="../index.html#case">Case study</a>
+                <a data-i18n="nav.contact" href="../index.html#contact">Contact</a>
             </nav>
             <div class="topbar-right">
                 <div class="social">
                     <a href="https://linkedin.com/in/phong-do-433385311/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                     <a href="https://dxphong22.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fa-brands fa-itch-io"></i></a>
                     <a href="https://github.com/phongdx22" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="vi" aria-pressed="false">VI</button>
                 </div>
             </div>
         </div>
@@ -51,8 +55,8 @@
             </div>
 
             <div class="hero-overlay">
-                <h1>Rallyfront</h1>
-                <p>Hybrid Tower Defense • Unity • C#</p>
+                <h1 data-i18n="p.1">Rallyfront</h1>
+                <p data-i18n="p.2">Hybrid Tower Defense • Unity • C#</p>
             </div>
         </section>
 
@@ -63,49 +67,49 @@
 
         <section class="project-info-section">
 
-            <h2 class="section-title">Overview</h2>
+            <h2 data-i18n="p.3" class="section-title">Overview</h2>
 
             <div class="project-info-grid">
 
                 <!-- LEFT -->
                 <div class="info-left">
-                    <p>
+                    <p data-i18n="p.4">
                         Rallyfront is a hybrid tower defense game that combines traditional defensive gameplay
                         with direct player involvement. In addition to placing and managing towers, players can
                         actively move around the map to repair defenses and support their setup during combat.
                     </p>
 
-                    <p>
+                    <p data-i18n="p.5">
                         The project focuses on blending strategic planning with real-time decision-making,
                         requiring players to balance long-term tower placement with immediate in-game actions.
                     </p>
 
-                    <h3 class="subheading">Gameplay</h3>
+                    <h3 data-i18n="p.6" class="subheading">Gameplay</h3>
 
                     <ul class="gameplay-list">
-                        <li>Classic tower defense structure with enemy waves</li>
-                        <li>Player-controlled character that can move and repair towers</li>
-                        <li>Resource management for building and maintaining defenses</li>
-                        <li>Increasing difficulty through enemy scaling</li>
-                        <li>Strategic positioning combined with active player intervention</li>
+                        <li data-i18n="p.7">Classic tower defense structure with enemy waves</li>
+                        <li data-i18n="p.8">Player-controlled character that can move and repair towers</li>
+                        <li data-i18n="p.9">Resource management for building and maintaining defenses</li>
+                        <li data-i18n="p.10">Increasing difficulty through enemy scaling</li>
+                        <li data-i18n="p.11">Strategic positioning combined with active player intervention</li>
                     </ul>
                 </div>
 
                 <!-- RIGHT -->
                 <div class="info-right">
                     <div class="info-block">
-                        <h3>Engine</h3>
-                        <p>Unity 2022.3.62f2</p>
+                        <h3 data-i18n="p.12">Engine</h3>
+                        <p data-i18n="p.13">Unity 2022.3.62f2</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Language</h3>
-                        <p>C#</p>
+                        <h3 data-i18n="p.14">Language</h3>
+                        <p data-i18n="p.15">C#</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Role</h3>
-                        <p>Game Designer</p>
+                        <h3 data-i18n="p.16">Role</h3>
+                        <p data-i18n="p.17">Game Designer</p>
                     </div>
                 </div>
 
@@ -118,14 +122,14 @@
             <div class="project-content">
                 <div class="project-split">
                     <div class="text">
-                        <h2>Design Breakdown</h2>
-                        <p>
+                        <h2 data-i18n="p.18">Design Breakdown</h2>
+                        <p data-i18n="p.19">
                             The core design goal was to enhance traditional tower defense gameplay by introducing
                             player agency during combat. Instead of relying solely on automated defenses, players
                             must actively respond to threats by repairing damaged towers and reinforcing weak points.
                         </p>
 
-                        <p>
+                        <p data-i18n="p.20">
                             This hybrid approach creates a dynamic gameplay loop where strategic preparation and
                             real-time decision-making are equally important, increasing engagement compared to
                             passive tower defense systems.
@@ -141,28 +145,30 @@
 
         <!-- SYSTEMS -->
         <section class="project-section">
-            <h2>Systems Design</h2>
+            <h2 data-i18n="p.21">Systems Design</h2>
 
             <ul>
-                <li>Designed and balanced multiple tower types with distinct roles</li>
-                <li>Implemented damage, attack rate, and range tuning for gameplay balance</li>
-                <li>Ensured each tower contributes meaningfully to different strategies</li>
-                <li>Balanced progression to maintain challenge across waves</li>
+                <li data-i18n="p.22">Designed and balanced multiple tower types with distinct roles</li>
+                <li data-i18n="p.23">Implemented damage, attack rate, and range tuning for gameplay balance</li>
+                <li data-i18n="p.24">Ensured each tower contributes meaningfully to different strategies</li>
+                <li data-i18n="p.25">Balanced progression to maintain challenge across waves</li>
             </ul>
 
-            <h3>Gameplay Balance</h3>
+            <h3 data-i18n="p.26">Gameplay Balance</h3>
             <ul>
-                <li>Iterated on tower efficiency and cost to achieve fair difficulty scaling</li>
-                <li>Adjusted enemy pressure to encourage active player intervention</li>
-                <li>Tested different configurations to support multiple viable playstyles</li>
+                <li data-i18n="p.27">Iterated on tower efficiency and cost to achieve fair difficulty scaling</li>
+                <li data-i18n="p.28">Adjusted enemy pressure to encourage active player intervention</li>
+                <li data-i18n="p.29">Tested different configurations to support multiple viable playstyles</li>
             </ul>
         </section>
         <nav class="project-nav" aria-label="More projects">
-            <a href="echoes-of-the-depths.html"><span class="label">← Previous project</span><span class="name">Echoes of the Depths</span></a>
-            <a href="lab-survival.html" class="next"><span class="label">Next project →</span><span class="name">Lab Survival</span></a>
+            <a href="echoes-of-the-depths.html"><span data-i18n="p.30" class="label">← Previous project</span><span data-i18n="p.31" class="name">Echoes of the Depths</span></a>
+            <a href="lab-survival.html" class="next"><span data-i18n="p.32" class="label">Next project →</span><span data-i18n="p.33" class="name">Lab Survival</span></a>
         </nav>
     </main>
 
+    <script src="../i18n/rallyfront.vi.js"></script>
+    <script src="../lang.js"></script>
 </body>
 
 </html>

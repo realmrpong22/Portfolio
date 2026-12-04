@@ -28,16 +28,20 @@
         <div class="topbar-inner">
             <a href="../index.html" class="brand">Do Xuan Phong</a>
             <nav class="topnav" aria-label="Sections">
-                <a href="../index.html#experience">Experience</a>
-                <a href="../index.html#projects">Projects</a>
-                <a href="../index.html#case">Case study</a>
-                <a href="../index.html#contact">Contact</a>
+                <a data-i18n="nav.experience" href="../index.html#experience">Experience</a>
+                <a data-i18n="nav.projects" href="../index.html#projects">Projects</a>
+                <a data-i18n="nav.case" href="../index.html#case">Case study</a>
+                <a data-i18n="nav.contact" href="../index.html#contact">Contact</a>
             </nav>
             <div class="topbar-right">
                 <div class="social">
                     <a href="https://linkedin.com/in/phong-do-433385311/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                     <a href="https://dxphong22.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fa-brands fa-itch-io"></i></a>
                     <a href="https://github.com/phongdx22" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="vi" aria-pressed="false">VI</button>
                 </div>
             </div>
         </div>
@@ -51,33 +55,33 @@
             </div>
 
             <div class="hero-overlay">
-                <h1>Animal Matching</h1>
-                <p>Match-3 Puzzle Game • Unity • C#</p>
+                <h1 data-i18n="p.1">Animal Matching</h1>
+                <p data-i18n="p.2">Match-3 Puzzle Game • Unity • C#</p>
             </div>
         </section>
 
         <section class="project-webgl-section">
-            <h2>Play the Alpha Build</h2>
+            <h2 data-i18n="p.3">Play the Alpha Build</h2>
 
             <div id="game-container" class="game-aspect-ratio-box">
 
                 <div class="game-placeholder">
                     <img src="../images/Animal Matching.webp" alt="Animal Matching menu">
                     <button class="play-btn" onclick="startLoading()">
-                        <i class="fa-solid fa-play"></i> Play in Browser
+                        <i class="fa-solid fa-play"></i> <span data-i18n="play.btn">Play in Browser</span>
                     </button>
-                    <span class="desktop-note">Best played on desktop</span>
+                    <span class="desktop-note" data-i18n="play.desktop">Best played on desktop</span>
                 </div>
 
             </div>
 
             <div class="game-footer">
                 <div class="game-controls-hint">
-                    <span><i class="fa-solid fa-mouse"></i> Click and drag to swap animals</span>
+                    <span><i class="fa-solid fa-mouse"></i> <span data-i18n="ctrl.1">Click and drag to swap animals</span></span>
                 </div>
 
                 <button class="fullscreen-btn" onclick="toggleFullscreen()" disabled>
-                    <i class="fa-solid fa-expand"></i> Fullscreen
+                    <i class="fa-solid fa-expand"></i> <span data-i18n="play.full">Fullscreen</span>
                 </button>
             </div>
         </section>
@@ -89,50 +93,50 @@
 
         <section class="project-info-section">
 
-            <h2 class="section-title">Overview</h2>
+            <h2 data-i18n="p.4" class="section-title">Overview</h2>
 
             <div class="project-info-grid">
 
                 <!-- LEFT -->
                 <div class="info-left">
-                    <p>
+                    <p data-i18n="p.5">
                         Animal Matching is a classic match-3 puzzle game developed in Unity for both PC and Android.
                         The project focuses on building a complete and responsive match-3 gameplay system from scratch,
                         including tile swapping, match detection, and cascading board resolution.
                     </p>
 
-                    <p>
+                    <p data-i18n="p.6">
                         The core objective of the project was to implement a solid technical foundation for match-3
                         games,
                         with an emphasis on clean system interactions, extensibility, and satisfying gameplay feedback.
                     </p>
 
-                    <h3 class="subheading">Gameplay</h3>
+                    <h3 data-i18n="p.7" class="subheading">Gameplay</h3>
 
                     <ul class="gameplay-list">
-                        <li>Classic match-3 gameplay with adjacent tile swapping</li>
-                        <li>Automatic match detection for horizontal and vertical patterns</li>
-                        <li>Cascading matches triggered by gravity-based tile refill</li>
-                        <li>Special bomb tiles created through larger matches</li>
-                        <li>Continuous board updates with responsive input handling</li>
+                        <li data-i18n="p.8">Classic match-3 gameplay with adjacent tile swapping</li>
+                        <li data-i18n="p.9">Automatic match detection for horizontal and vertical patterns</li>
+                        <li data-i18n="p.10">Cascading matches triggered by gravity-based tile refill</li>
+                        <li data-i18n="p.11">Special bomb tiles created through larger matches</li>
+                        <li data-i18n="p.12">Continuous board updates with responsive input handling</li>
                     </ul>
                 </div>
 
                 <!-- RIGHT -->
                 <div class="info-right">
                     <div class="info-block">
-                        <h3>Engine</h3>
-                        <p>Unity 2022.3.62f2</p>
+                        <h3 data-i18n="p.13">Engine</h3>
+                        <p data-i18n="p.14">Unity 2022.3.62f2</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Language</h3>
-                        <p>C#</p>
+                        <h3 data-i18n="p.15">Language</h3>
+                        <p data-i18n="p.16">C#</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Role</h3>
-                        <p>Solo Developer<br>Game Designer<br>Programmer</p>
+                        <h3 data-i18n="p.17">Role</h3>
+                        <p data-i18n="p.18">Solo Developer<br>Game Designer<br>Programmer</p>
                     </div>
                 </div>
 
@@ -145,14 +149,14 @@
             <div class="project-content">
                 <div class="project-split">
                     <div class="text">
-                        <h2>Design Breakdown</h2>
-                        <p>
+                        <h2 data-i18n="p.19">Design Breakdown</h2>
+                        <p data-i18n="p.20">
                             The design prioritizes responsiveness and clarity, ensuring that each player action produces
                             immediate and readable feedback. Tile movement, match resolution timing, and cascading
                             effects were carefully tuned to create a satisfying gameplay loop.
                         </p>
 
-                        <p>
+                        <p data-i18n="p.21">
                             Rather than focusing on level-based progression, the project emphasizes systemic design,
                             where interactions between matching, gravity, and special tiles create dynamic outcomes
                             without requiring handcrafted content.
@@ -168,27 +172,27 @@
 
         <!-- SYSTEMS -->
         <section class="project-section">
-            <h2>Systems Design</h2>
+            <h2 data-i18n="p.22">Systems Design</h2>
 
-            <h3>Player Systems</h3>
-            <h3>Core Systems</h3>
+            <h3 data-i18n="p.23">Player Systems</h3>
+            <h3 data-i18n="p.24">Core Systems</h3>
             <ul>
-                <li>Grid-based board system managing tile positions and state</li>
-                <li>Match detection system supporting both horizontal and vertical chains</li>
-                <li>Cascade resolution pipeline using coroutines for sequential updates</li>
-                <li>Tile swapping system with validation and rollback for invalid moves</li>
+                <li data-i18n="p.25">Grid-based board system managing tile positions and state</li>
+                <li data-i18n="p.26">Match detection system supporting both horizontal and vertical chains</li>
+                <li data-i18n="p.27">Cascade resolution pipeline using coroutines for sequential updates</li>
+                <li data-i18n="p.28">Tile swapping system with validation and rollback for invalid moves</li>
             </ul>
 
-            <h3>Power-up System</h3>
+            <h3 data-i18n="p.29">Power-up System</h3>
             <ul>
-                <li>Bomb tiles generated from larger matches</li>
-                <li>Area, row, and column clearing effects</li>
-                <li>Integrated with match resolution system for chain reactions</li>
+                <li data-i18n="p.30">Bomb tiles generated from larger matches</li>
+                <li data-i18n="p.31">Area, row, and column clearing effects</li>
+                <li data-i18n="p.32">Integrated with match resolution system for chain reactions</li>
             </ul>
         </section>
         <nav class="project-nav" aria-label="More projects">
-            <a href="lab-survival.html"><span class="label">← Previous project</span><span class="name">Lab Survival</span></a>
-            <a href="platform-in-threes.html" class="next"><span class="label">Next project →</span><span class="name">Platform in Threes</span></a>
+            <a href="lab-survival.html"><span data-i18n="p.33" class="label">← Previous project</span><span data-i18n="p.34" class="name">Lab Survival</span></a>
+            <a href="platform-in-threes.html" class="next"><span data-i18n="p.35" class="label">Next project →</span><span data-i18n="p.36" class="name">Platform in Threes</span></a>
         </nav>
     </main>
 
@@ -214,6 +218,8 @@
     </script>
 
 
+    <script src="../i18n/animal-matching.vi.js"></script>
+    <script src="../lang.js"></script>
 </body>
 
 </html>

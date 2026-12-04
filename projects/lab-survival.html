@@ -28,16 +28,20 @@
         <div class="topbar-inner">
             <a href="../index.html" class="brand">Do Xuan Phong</a>
             <nav class="topnav" aria-label="Sections">
-                <a href="../index.html#experience">Experience</a>
-                <a href="../index.html#projects">Projects</a>
-                <a href="../index.html#case">Case study</a>
-                <a href="../index.html#contact">Contact</a>
+                <a data-i18n="nav.experience" href="../index.html#experience">Experience</a>
+                <a data-i18n="nav.projects" href="../index.html#projects">Projects</a>
+                <a data-i18n="nav.case" href="../index.html#case">Case study</a>
+                <a data-i18n="nav.contact" href="../index.html#contact">Contact</a>
             </nav>
             <div class="topbar-right">
                 <div class="social">
                     <a href="https://linkedin.com/in/phong-do-433385311/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                     <a href="https://dxphong22.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fa-brands fa-itch-io"></i></a>
                     <a href="https://github.com/phongdx22" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="vi" aria-pressed="false">VI</button>
                 </div>
             </div>
         </div>
@@ -51,34 +55,34 @@
             </div>
 
             <div class="hero-overlay">
-                <h1>Lab Survival</h1>
-                <p>2D Roguelike Top-down Shooter • Unity • C#</p>
+                <h1 data-i18n="p.1">Lab Survival</h1>
+                <p data-i18n="p.2">2D Roguelike Top-down Shooter • Unity • C#</p>
             </div>
         </section>
 
         <section class="project-webgl-section">
-            <h2>Play the Alpha Build</h2>
+            <h2 data-i18n="p.3">Play the Alpha Build</h2>
 
             <div id="game-container" class="game-aspect-ratio-box">
 
                 <div class="game-placeholder">
                     <img src="../images/Lab Survival.png" alt="Lab Survival Menu">
                     <button class="play-btn" onclick="startLoading()">
-                        <i class="fa-solid fa-play"></i> Play in Browser
+                        <i class="fa-solid fa-play"></i> <span data-i18n="play.btn">Play in Browser</span>
                     </button>
-                    <span class="desktop-note">Best played on desktop</span>
+                    <span class="desktop-note" data-i18n="play.desktop">Best played on desktop</span>
                 </div>
 
             </div>
 
             <div class="game-footer">
                 <div class="game-controls-hint">
-                    <span><i class="fa-solid fa-keyboard"></i> WASD to Move</span>
-                    <span><i class="fa-solid fa-mouse"></i> Click to Shoot</span>
+                    <span><i class="fa-solid fa-keyboard"></i> <span data-i18n="ctrl.1">WASD to Move</span></span>
+                    <span><i class="fa-solid fa-mouse"></i> <span data-i18n="ctrl.2">Click to Shoot</span></span>
                 </div>
 
                 <button class="fullscreen-btn" onclick="toggleFullscreen()" disabled>
-                    <i class="fa-solid fa-expand"></i> Fullscreen
+                    <i class="fa-solid fa-expand"></i> <span data-i18n="play.full">Fullscreen</span>
                 </button>
             </div>
         </section>
@@ -95,49 +99,49 @@
 
         <section class="project-info-section">
 
-            <h2 class="section-title">Overview</h2>
+            <h2 data-i18n="p.4" class="section-title">Overview</h2>
 
             <div class="project-info-grid">
 
                 <!-- LEFT -->
                 <div class="info-left">
-                    <p>
+                    <p data-i18n="p.5">
                         Lab Survival is a wave-based top-down shooter developed in Unity, centered around
                         fast-paced combat and a roguelike upgrade system. Players must survive increasingly
                         difficult waves of enemies while adapting their build through randomized upgrades.
                     </p>
 
-                    <p>
+                    <p data-i18n="p.6">
                         The project focuses on combining moment-to-moment gameplay with long-term decision-making,
                         allowing each run to evolve differently based on player choices and upgrade combinations.
                     </p>
 
-                    <h3 class="subheading">Gameplay</h3>
+                    <h3 data-i18n="p.7" class="subheading">Gameplay</h3>
 
                     <ul class="gameplay-list">
-                        <li>Wave-based survival against escalating enemy difficulty</li>
-                        <li>Roguelike upgrade system with 3 choices after each wave</li>
-                        <li>Build variety through combinable weapon modifiers</li>
-                        <li>Fast-paced shooting with continuous enemy pressure</li>
-                        <li>Replayable runs with different upgrade paths</li>
+                        <li data-i18n="p.8">Wave-based survival against escalating enemy difficulty</li>
+                        <li data-i18n="p.9">Roguelike upgrade system with 3 choices after each wave</li>
+                        <li data-i18n="p.10">Build variety through combinable weapon modifiers</li>
+                        <li data-i18n="p.11">Fast-paced shooting with continuous enemy pressure</li>
+                        <li data-i18n="p.12">Replayable runs with different upgrade paths</li>
                     </ul>
                 </div>
 
                 <!-- RIGHT -->
                 <div class="info-right">
                     <div class="info-block">
-                        <h3>Engine</h3>
-                        <p>Unity 2022.3.62f2</p>
+                        <h3 data-i18n="p.13">Engine</h3>
+                        <p data-i18n="p.14">Unity 2022.3.62f2</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Language</h3>
-                        <p>C#</p>
+                        <h3 data-i18n="p.15">Language</h3>
+                        <p data-i18n="p.16">C#</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Role</h3>
-                        <p>Solo Developer<br>Game Designer<br>Programmer</p>
+                        <h3 data-i18n="p.17">Role</h3>
+                        <p data-i18n="p.18">Solo Developer<br>Game Designer<br>Programmer</p>
                     </div>
                 </div>
 
@@ -150,15 +154,15 @@
             <div class="project-content">
                 <div class="project-split">
                     <div class="text">
-                        <h2>Design Breakdown</h2>
-                        <p>
+                        <h2 data-i18n="p.19">Design Breakdown</h2>
+                        <p data-i18n="p.20">
                             The core design revolves around creating meaningful player decisions through the upgrade
                             system.
                             After each wave, players are presented with three randomized upgrades, encouraging strategic
                             choices that shape the direction of each run. <br><br>
                         </p>
 
-                        <p>
+                        <p data-i18n="p.21">
                             Upgrades are designed to interact with each other, allowing for emergent builds such as
                             multi-projectile spread attacks or piercing shots that change how players approach combat.
                             This system adds depth without requiring handcrafted levels or scripted encounters.
@@ -174,27 +178,27 @@
 
         <!-- SYSTEMS -->
         <section class="project-section">
-            <h2>Systems Design</h2>
+            <h2 data-i18n="p.22">Systems Design</h2>
 
-            <h3>Combat System</h3>
+            <h3 data-i18n="p.23">Combat System</h3>
             <ul>
-                <li>Top-down shooting system with responsive player controls</li>
-                <li>Enemy spawning system with increasing difficulty per wave</li>
-                <li>Collision and damage handling for player and enemies</li>
-                <li>Projectile system supporting multiple modifiers</li>
+                <li data-i18n="p.24">Top-down shooting system with responsive player controls</li>
+                <li data-i18n="p.25">Enemy spawning system with increasing difficulty per wave</li>
+                <li data-i18n="p.26">Collision and damage handling for player and enemies</li>
+                <li data-i18n="p.27">Projectile system supporting multiple modifiers</li>
             </ul>
 
-            <h3>Upgrade System</h3>
+            <h3 data-i18n="p.28">Upgrade System</h3>
             <ul>
-                <li>Roguelike upgrade selection with 3 randomized options per wave</li>
-                <li>Stackable upgrades affecting weapon behavior</li>
-                <li>Examples include spread shot (multi-projectile) and pierce (enemy penetration)</li>
-                <li>System designed for easy expansion with new upgrade types</li>
+                <li data-i18n="p.29">Roguelike upgrade selection with 3 randomized options per wave</li>
+                <li data-i18n="p.30">Stackable upgrades affecting weapon behavior</li>
+                <li data-i18n="p.31">Examples include spread shot (multi-projectile) and pierce (enemy penetration)</li>
+                <li data-i18n="p.32">System designed for easy expansion with new upgrade types</li>
             </ul>
         </section>
         <nav class="project-nav" aria-label="More projects">
-            <a href="rallyfront.html"><span class="label">← Previous project</span><span class="name">Rallyfront</span></a>
-            <a href="animal-matching.html" class="next"><span class="label">Next project →</span><span class="name">Animal Matching</span></a>
+            <a href="rallyfront.html"><span data-i18n="p.33" class="label">← Previous project</span><span data-i18n="p.34" class="name">Rallyfront</span></a>
+            <a href="animal-matching.html" class="next"><span data-i18n="p.35" class="label">Next project →</span><span data-i18n="p.36" class="name">Animal Matching</span></a>
         </nav>
     </main>
 
@@ -219,6 +223,8 @@
         }
     </script>
 
+    <script src="../i18n/lab-survival.vi.js"></script>
+    <script src="../lang.js"></script>
 </body>
 
 </html>

@@ -103,8 +103,16 @@
     'save.slot2': 'CV',
     'save.meta': 'PDF · cập nhật 12/2026',
     'save.new': 'Liên hệ',
-    'save.email': 'Gửi email'
+    'save.email': 'Gửi email',
+
+    // Shared by project pages with a playable build.
+    'play.btn': 'Chơi trên trình duyệt',
+    'play.desktop': 'Nên chơi trên máy tính',
+    'play.full': 'Toàn màn hình'
   };
+
+  // Project pages add their own strings through window.VI_EXTRA (see i18n/).
+  if (window.VI_EXTRA) { for (var k in window.VI_EXTRA) VI[k] = window.VI_EXTRA[k]; }
 
   var KEY = 'portfolio-lang';
   var nodes = document.querySelectorAll('[data-i18n]');

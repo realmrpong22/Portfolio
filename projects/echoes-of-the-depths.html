@@ -28,16 +28,20 @@
         <div class="topbar-inner">
             <a href="../index.html" class="brand">Do Xuan Phong</a>
             <nav class="topnav" aria-label="Sections">
-                <a href="../index.html#experience">Experience</a>
-                <a href="../index.html#projects">Projects</a>
-                <a href="../index.html#case">Case study</a>
-                <a href="../index.html#contact">Contact</a>
+                <a data-i18n="nav.experience" href="../index.html#experience">Experience</a>
+                <a data-i18n="nav.projects" href="../index.html#projects">Projects</a>
+                <a data-i18n="nav.case" href="../index.html#case">Case study</a>
+                <a data-i18n="nav.contact" href="../index.html#contact">Contact</a>
             </nav>
             <div class="topbar-right">
                 <div class="social">
                     <a href="https://linkedin.com/in/phong-do-433385311/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                     <a href="https://dxphong22.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io"><i class="fa-brands fa-itch-io"></i></a>
                     <a href="https://github.com/phongdx22" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="vi" aria-pressed="false">VI</button>
                 </div>
             </div>
         </div>
@@ -51,36 +55,36 @@
             </div>
 
             <div class="hero-overlay">
-                <h1>Echoes of the Depths</h1>
-                <p>2D Metroidvania • Unity • C#</p>
+                <h1 data-i18n="p.1">Echoes of the Depths</h1>
+                <p data-i18n="p.2">2D Metroidvania • Unity • C#</p>
             </div>
         </section>
 
         <section class="project-webgl-section">
-            <h2>Play the Alpha Build</h2>
+            <h2 data-i18n="p.3">Play the Alpha Build</h2>
 
             <div id="game-container" class="game-aspect-ratio-box">
 
                 <div class="game-placeholder">
                     <img src="../images/Echoes of the Depths.png" alt="Echoes of the Depths menu">
                     <button class="play-btn" onclick="startLoading()">
-                        <i class="fa-solid fa-play"></i> Play in Browser
+                        <i class="fa-solid fa-play"></i> <span data-i18n="play.btn">Play in Browser</span>
                     </button>
-                    <span class="desktop-note">Best played on desktop</span>
+                    <span class="desktop-note" data-i18n="play.desktop">Best played on desktop</span>
                 </div>
 
             </div>
 
             <div class="game-footer">
                 <div class="game-controls-hint">
-                    <span><i class="fa-solid fa-keyboard"></i> WASD to Move</span>
-                    <span><i class="fa-solid fa-keyboard"></i> Space to Jump</span>
-                    <span><i class="fa-solid fa-keyboard"></i> Shift / Right Click to Dash</span>
-                    <span><i class="fa-solid fa-mouse"></i> Left Click to Attack</span>
+                    <span><i class="fa-solid fa-keyboard"></i> <span data-i18n="ctrl.1">WASD to Move</span></span>
+                    <span><i class="fa-solid fa-keyboard"></i> <span data-i18n="ctrl.2">Space to Jump</span></span>
+                    <span><i class="fa-solid fa-keyboard"></i> <span data-i18n="ctrl.3">Shift / Right Click to Dash</span></span>
+                    <span><i class="fa-solid fa-mouse"></i> <span data-i18n="ctrl.4">Left Click to Attack</span></span>
                 </div>
 
                 <button class="fullscreen-btn" onclick="toggleFullscreen()" disabled>
-                    <i class="fa-solid fa-expand"></i> Fullscreen
+                    <i class="fa-solid fa-expand"></i> <span data-i18n="play.full">Fullscreen</span>
                 </button>
             </div>
         </section>
@@ -92,47 +96,47 @@
 
         <section class="project-info-section">
 
-            <h2 class="section-title">Overview</h2>
+            <h2 data-i18n="p.4" class="section-title">Overview</h2>
 
             <div class="project-info-grid">
 
                 <!-- LEFT -->
                 <div class="info-left">
-                    <p>
+                    <p data-i18n="p.5">
                         A 2D action-platformer prototype inspired by Metroidvania games.
                         Built as a solo project focusing on core gameplay systems.
                     </p>
 
-                    <p>
+                    <p data-i18n="p.6">
                         The game emphasizes exploration, ability-based progression, and
                         interconnected world design that encourages backtracking.
                     </p>
 
-                    <h3 class="subheading">Gameplay</h3>
+                    <h3 data-i18n="p.7" class="subheading">Gameplay</h3>
 
                     <ul class="gameplay-list">
-                        <li>Exploration-driven progression with ability gating</li>
-                        <li>Fast-paced melee combat with dodge mechanics</li>
-                        <li>Puzzle trials that alter boss encounters</li>
-                        <li>Non-linear level design with backtracking</li>
+                        <li data-i18n="p.8">Exploration-driven progression with ability gating</li>
+                        <li data-i18n="p.9">Fast-paced melee combat with dodge mechanics</li>
+                        <li data-i18n="p.10">Puzzle trials that alter boss encounters</li>
+                        <li data-i18n="p.11">Non-linear level design with backtracking</li>
                     </ul>
                 </div>
 
                 <!-- RIGHT -->
                 <div class="info-right">
                     <div class="info-block">
-                        <h3>Engine</h3>
-                        <p>Unity 2022.3.62f2</p>
+                        <h3 data-i18n="p.12">Engine</h3>
+                        <p data-i18n="p.13">Unity 2022.3.62f2</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Language</h3>
-                        <p>C#</p>
+                        <h3 data-i18n="p.14">Language</h3>
+                        <p data-i18n="p.15">C#</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Role</h3>
-                        <p>Game Designer<br>Programmer</p>
+                        <h3 data-i18n="p.16">Role</h3>
+                        <p data-i18n="p.17">Game Designer<br>Developer</p>
                     </div>
                 </div>
 
@@ -145,13 +149,13 @@
             <div class="project-content">
                 <div class="project-split">
                     <div class="text">
-                        <h2>Design Breakdown</h2>
-                        <p>
+                        <h2 data-i18n="p.18">Design Breakdown</h2>
+                        <p data-i18n="p.19">
                             The game is built around an ability-driven progression loop that encourages
                             exploration and backtracking.
                         </p>
 
-                        <p>
+                        <p data-i18n="p.20">
                             Players can either fight bosses directly or complete puzzle trials to weaken them,
                             creating a dual approach to progression.
                         </p>
@@ -166,26 +170,26 @@
 
         <!-- SYSTEMS -->
         <section class="project-section">
-            <h2>Systems Design</h2>
+            <h2 data-i18n="p.21">Systems Design</h2>
 
-            <h3>Player Systems</h3>
+            <h3 data-i18n="p.22">Player Systems</h3>
             <ul>
-                <li>Modular ability system (Dash, Double Jump, Wall Jump, Pulse)</li>
-                <li>Physics-based movement with acceleration and variable jump height</li>
-                <li>Checkpoint system handling respawn and progression</li>
+                <li data-i18n="p.23">Modular ability system (Dash, Double Jump, Wall Jump, Pulse)</li>
+                <li data-i18n="p.24">Physics-based movement with acceleration and variable jump height</li>
+                <li data-i18n="p.25">Checkpoint system handling respawn and progression</li>
             </ul>
 
-            <h3>Enemy Design</h3>
+            <h3 data-i18n="p.26">Enemy Design</h3>
             <ul>
-                <li>Behavior Tree-based AI system instead of FSM</li>
-                <li>Enemies evaluate conditions dynamically (detect → chase → attack)</li>
-                <li>Reusable modular nodes for scalable enemy design</li>
+                <li data-i18n="p.27">Behavior Tree-based AI system instead of FSM</li>
+                <li data-i18n="p.28">Enemies evaluate conditions dynamically (detect → chase → attack)</li>
+                <li data-i18n="p.29">Reusable modular nodes for scalable enemy design</li>
             </ul>
         </section>
 
         <section class="project-gdd">
-            <h2>Full Design Document</h2>
-            <p>
+            <h2 data-i18n="p.30">Full Design Document</h2>
+            <p data-i18n="p.31">
                 Interested in a deeper look at the design process, systems, and technical structure?
                 You can view the full Game Design Document below.
             </p>
@@ -194,8 +198,8 @@
             </a>
         </section>
         <nav class="project-nav" aria-label="More projects">
-            <a href="the-one-after.html"><span class="label">← Previous project</span><span class="name">The One After</span></a>
-            <a href="rallyfront.html" class="next"><span class="label">Next project →</span><span class="name">Rallyfront</span></a>
+            <a href="the-one-after.html"><span data-i18n="p.32" class="label">← Previous project</span><span data-i18n="p.33" class="name">The One After</span></a>
+            <a href="rallyfront.html" class="next"><span data-i18n="p.34" class="label">Next project →</span><span data-i18n="p.35" class="name">Rallyfront</span></a>
         </nav>
     </main>
 
@@ -220,6 +224,8 @@
         }
     </script>
 
+    <script src="../i18n/echoes-of-the-depths.vi.js"></script>
+    <script src="../lang.js"></script>
 </body>
 
 </html>
