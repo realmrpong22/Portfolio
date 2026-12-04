@@ -22,31 +22,35 @@
   --red: #E07A6A;
   --green: #7FCB8F;
 
-  --font-display: 'Cinzel', Georgia, serif;
-  --font-pixel: 'Silkscreen', ui-monospace, monospace;
+  --font-display: 'Inter', system-ui, sans-serif;
+  --font-pixel: 'Inter', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, sans-serif;
 
   --wrap: 1200px;
 }
 
-/* Silkscreen and Cinzel have no Vietnamese glyphs: swap fonts when VI is on */
-html[lang="vi"] {
-  --font-display: 'Playfair Display', Georgia, serif;
-  --font-pixel: 'Inter', system-ui, sans-serif;
+/* Small uppercase labels (badges, meta lines, nav) */
+.pixel,
+.label,
+.btn,
+.legend,
+.rarity-tag,
+.attrs,
+.kind,
+.chart-caption,
+.lang-switch,
+.play-btn,
+.fullscreen-btn,
+.gdd-btn,
+.hero-overlay p {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
-html[lang="vi"] .pixel,
-html[lang="vi"] .label,
-html[lang="vi"] .topnav,
-html[lang="vi"] .btn,
-html[lang="vi"] .legend,
-html[lang="vi"] .rarity-tag,
-html[lang="vi"] .attrs,
-html[lang="vi"] .kind,
-html[lang="vi"] .patch-lines,
-html[lang="vi"] .chart-caption {
-  font-weight: 600;
-  letter-spacing: 0.02em;
+h1, h2, h3, h4 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
 * {
@@ -123,8 +127,7 @@ section[id] {
 .brand {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 20px;
-  letter-spacing: 0.04em;
+  font-size: 19px;
   color: var(--text);
 }
 
@@ -137,8 +140,8 @@ section[id] {
   flex-wrap: wrap;
   gap: 4px 22px;
   flex: 1 1 auto;
-  font-family: var(--font-pixel);
-  font-size: 13px;
+  font-size: 14px;
+  font-weight: 500;
 }
 
 .topnav a {
@@ -381,7 +384,8 @@ section[id] {
 }
 
 .skills-row .pixel {
-  width: 52px;
+  width: 64px;
+  white-space: nowrap;
   font-size: 12px;
   color: var(--muted);
 }

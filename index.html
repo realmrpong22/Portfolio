@@ -15,7 +15,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@600;700&family=Silkscreen&family=Inter:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
         integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -25,16 +25,16 @@
 </head>
 
 <body>
-    <!-- TOP BAR -->
+    <!-- NAV -->
     <header class="topbar">
         <div class="topbar-inner">
             <a href="./" class="brand">Do Xuan Phong</a>
 
             <nav class="topnav" aria-label="Sections">
-                <a href="#inventory" data-i18n="nav.inventory">Inventory</a>
-                <a href="#quests" data-i18n="nav.quests">Quest log</a>
-                <a href="#patch" data-i18n="nav.patch">Patch notes</a>
-                <a href="#save" data-i18n="nav.save">Save file</a>
+                <a href="#projects" data-i18n="nav.projects">Projects</a>
+                <a href="#experience" data-i18n="nav.experience">Experience</a>
+                <a href="#case" data-i18n="nav.case">Case study</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
             </nav>
 
             <div class="topbar-right">
@@ -52,7 +52,7 @@
     </header>
 
     <main>
-        <!-- CHARACTER SHEET -->
+        <!-- INTRO -->
         <section class="wrap" id="top">
             <div class="sheet frame">
                 <div class="portrait">
@@ -62,14 +62,14 @@
                             <path d="M10 58c2-12 11-19 22-19s20 7 22 19"></path>
                         </svg>
                     </div>
-                    <p class="label status" data-i18n="hero.status">Status: Open to offers</p>
+                    <p class="label status" data-i18n="hero.status">Open to opportunities</p>
                 </div>
 
                 <div class="sheet-main">
-                    <p class="label" data-i18n="hero.class">Class · Game Designer</p>
+                    <p class="label" data-i18n="hero.class">Game Designer</p>
                     <h1 data-i18n="hero.title">Hi, I'm Phong</h1>
                     <p class="lead" data-i18n="hero.lead">Game designer with live mobile experience, focused on balancing and
-                        RPG/strategy. Currently building <a href="#inventory">Embers of Aldmere</a>; earlier work includes
+                        RPG/strategy. Currently building <a href="#projects">Embers of Aldmere</a>; earlier work includes
                         <a href="projects/the-one-after.html">The One After</a> and
                         <a href="projects/echoes-of-the-depths.html">Echoes of the Depths</a>.</p>
 
@@ -95,13 +95,13 @@
                     </div>
 
                     <div class="actions">
-                        <a href="#inventory" class="btn btn-gold"><i class="fa-solid fa-play"></i> <span data-i18n="hero.start">Start</span></a>
-                        <a href="#save" class="btn" data-i18n="hero.cv">Load CV</a>
+                        <a href="#projects" class="btn btn-gold"><i class="fa-solid fa-play"></i> <span data-i18n="hero.start">See my work</span></a>
+                        <a href="#contact" class="btn" data-i18n="hero.cv">Download CV</a>
                     </div>
                 </div>
 
                 <div class="stats">
-                    <p class="label" data-i18n="stats.title">Lifetime stats</p>
+                    <p class="label" data-i18n="stats.title">At a glance</p>
                     <div>
                         <div class="stat-num">1,000+</div>
                         <div class="stat-lbl" data-i18n="stats.levels">Live levels designed</div>
@@ -118,18 +118,18 @@
             </div>
         </section>
 
-        <!-- INVENTORY -->
-        <section class="wrap section" id="inventory">
+        <!-- PROJECTS -->
+        <section class="wrap section" id="projects">
             <div class="section-head">
-                <h2 data-i18n="inv.title">Inventory</h2>
+                <h2 data-i18n="inv.title">Projects</h2>
                 <div class="legend">
-                    <span style="color: var(--gold)" data-i18n="inv.legendary">■ Legendary</span>
-                    <span style="color: var(--rare)" data-i18n="inv.rare">■ Rare</span>
-                    <span style="color: var(--common)" data-i18n="inv.common">■ Common</span>
+                    <span style="color: var(--gold)" data-i18n="inv.legendary">■ Featured</span>
+                    <span style="color: var(--rare)" data-i18n="inv.rare">■ Other projects</span>
+                    <span style="color: var(--common)" data-i18n="inv.common">■ Archive</span>
                 </div>
             </div>
 
-            <!-- Legendary: Embers of Aldmere (TODO: pitch, art, links) -->
+            <!-- Featured: Embers of Aldmere (TODO: pitch, art, links) -->
             <article class="slot legendary">
                 <div class="art">
                     <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#E8B44A" stroke-width="1.5" aria-hidden="true">
@@ -138,7 +138,7 @@
                     <span data-i18n="embers.art">Screenshots and GIFs coming soon</span>
                 </div>
                 <div class="body">
-                    <span class="rarity-tag" data-i18n="embers.tag">Legendary · In development</span>
+                    <span class="rarity-tag" data-i18n="embers.tag">Featured · In development</span>
                     <h3>Embers of Aldmere</h3>
                     <p data-i18n="embers.pitch">[Two-sentence pitch: what the player does, and the design problem it explores.]</p>
                     <div class="attrs">
@@ -154,12 +154,12 @@
                 </div>
             </article>
 
-            <!-- Rare -->
+            <!-- Other projects -->
             <div class="rare-grid">
                 <a href="projects/the-one-after.html" class="slot rare">
                     <div class="thumb"><img src="images/The One After.png" alt="" loading="lazy"></div>
                     <div class="info">
-                        <div class="kind" data-i18n="toa.kind">Rare · Playable · Game jam</div>
+                        <div class="kind" data-i18n="toa.kind">Playable · Game jam</div>
                         <h4>The One After</h4>
                         <p data-i18n="toa.desc">Turn-based boss fight · Designer, team of 3 · A boss that evolves after every defeat</p>
                     </div>
@@ -167,7 +167,7 @@
                 <a href="projects/echoes-of-the-depths.html" class="slot rare">
                     <div class="thumb"><img src="images/Echoes of the Depths.png" alt="" loading="lazy"></div>
                     <div class="info">
-                        <div class="kind" data-i18n="eotd.kind">Rare · Playable · Solo</div>
+                        <div class="kind" data-i18n="eotd.kind">Playable · Solo project</div>
                         <h4>Echoes of the Depths</h4>
                         <p data-i18n="eotd.desc">Metroidvania · Designer &amp; programmer · Puzzle trials that weaken bosses</p>
                     </div>
@@ -175,50 +175,50 @@
                 <a href="projects/rallyfront.html" class="slot rare">
                     <div class="thumb"><img src="images/Rallyfront.png" alt="" loading="lazy"></div>
                     <div class="info">
-                        <div class="kind" data-i18n="rf.kind">Rare · Design notes</div>
+                        <div class="kind" data-i18n="rf.kind">Design breakdown</div>
                         <h4>Rallyfront</h4>
                         <p data-i18n="rf.desc">Hybrid tower defense · Designer · Tower roles balanced around mid-fight repairs</p>
                     </div>
                 </a>
             </div>
 
-            <!-- Common -->
+            <!-- Archive -->
             <div class="common-grid">
                 <a href="projects/lab-survival.html" class="slot common">
                     <img src="images/Lab Survival.png" alt="" loading="lazy">
                     <div>
                         <div class="name">Lab Survival</div>
-                        <div class="kind" data-i18n="ls.kind">Common · Wave shooter</div>
+                        <div class="kind" data-i18n="ls.kind">Wave shooter</div>
                     </div>
                 </a>
                 <a href="projects/animal-matching.html" class="slot common">
                     <img src="images/Animal Matching.webp" alt="" loading="lazy">
                     <div>
                         <div class="name">Animal Matching</div>
-                        <div class="kind" data-i18n="am.kind">Common · Match-3</div>
+                        <div class="kind" data-i18n="am.kind">Match-3 puzzle</div>
                     </div>
                 </a>
                 <a href="projects/platform-in-threes.html" class="slot common">
                     <img src="images/Platform in Threes.png" alt="" loading="lazy">
                     <div>
                         <div class="name">Platform in Threes</div>
-                        <div class="kind" data-i18n="pit.kind">Common · UE5 puzzle</div>
+                        <div class="kind" data-i18n="pit.kind">UE5 puzzle-platformer</div>
                     </div>
                 </a>
                 <a href="projects/kingdom-and-heroes.html" class="slot common">
                     <img src="images/Kingdom and Heroes.jpg" alt="" loading="lazy">
                     <div>
                         <div class="name">Kingdom and Heroes</div>
-                        <div class="kind" data-i18n="kh.kind">Common · Board game</div>
+                        <div class="kind" data-i18n="kh.kind">Board game</div>
                     </div>
                 </a>
             </div>
         </section>
 
-        <!-- QUEST LOG -->
-        <section class="wrap section" id="quests">
+        <!-- EXPERIENCE -->
+        <section class="wrap section" id="experience">
             <div class="section-head">
-                <h2 data-i18n="quests.title">Quest log</h2>
+                <h2 data-i18n="quests.title">Experience</h2>
             </div>
 
             <div class="quests">
@@ -226,7 +226,7 @@
                 <article class="quest">
                     <div class="quest-logo empty" aria-hidden="true"></div>
                     <div class="quest-main">
-                        <p class="label" data-i18n="job1.when">▶ Active quest · June 2026 – Now</p>
+                        <p class="label" data-i18n="job1.when">Current · June 2026 – Present</p>
                         <h3>[Job title] · [Studio name]</h3>
                         <p data-i18n="job1.desc">1,000+ levels across 5 shipped titles. Difficulty tuning, economy balancing
                             and live data analysis.</p>
@@ -241,7 +241,7 @@
                 <article class="quest done">
                     <img src="images/percas-game-studio-logo.png" alt="Percas Game Studio logo" class="quest-logo">
                     <div class="quest-main">
-                        <p class="label" data-i18n="job2.when">✓ Completed · May – September 2025</p>
+                        <p class="label" data-i18n="job2.when">May – September 2025</p>
                         <h3 data-i18n="job2.title">Game Design Intern · Percas Game Studio</h3>
                         <p data-i18n="job2.desc">Designed 100+ levels for live Play Store games and balanced them from player
                             analytics. Maintained the studio's GDDs and pitched concepts, some of which were developed and
@@ -257,16 +257,16 @@
             </div>
         </section>
 
-        <!-- PATCH NOTES: CASE STUDY (TODO: real content) -->
-        <section class="wrap section" id="patch">
+        <!-- CASE STUDY (TODO: real content) -->
+        <section class="wrap section" id="case">
             <div class="patch frame">
                 <div class="patch-text">
-                    <p class="label" data-i18n="case.label">Case study · Patch notes</p>
+                    <p class="label" data-i18n="case.label">Case study</p>
                     <h2 data-i18n="case.title">Smoothing a difficulty spike in a live level curve</h2>
                     <div class="patch-lines">
-                        <div><span class="tag-bug">[BUG]</span> <span data-i18n="case.bug">[What the data showed]</span></div>
-                        <div><span class="tag-change">[CHANGE]</span> <span data-i18n="case.change">[What you tuned]</span></div>
-                        <div><span class="tag-result">[RESULT]</span> <span data-i18n="case.result">[Outcome]</span></div>
+                        <div><span class="tag-bug">Problem:</span> <span data-i18n="case.bug">[What the data showed]</span></div>
+                        <div><span class="tag-change">Change:</span> <span data-i18n="case.change">[What you tuned]</span></div>
+                        <div><span class="tag-result">Result:</span> <span data-i18n="case.result">[Outcome]</span></div>
                     </div>
                     <p class="label" style="margin-top: 20px; color: var(--muted)" data-i18n="case.soon">Full breakdown coming soon</p>
                 </div>
@@ -286,25 +286,25 @@
             </div>
         </section>
 
-        <!-- SAVE FILE: CV + CONTACT -->
-        <section class="save" id="save">
+        <!-- CONTACT + CV -->
+        <section class="save" id="contact">
             <div class="wrap">
-                <h2 data-i18n="save.title">Join the party?</h2>
+                <h2 data-i18n="save.title">Get in touch</h2>
                 <p data-i18n="save.sub">Open to game design roles in balancing, systems and live ops.</p>
 
                 <div class="save-slots">
                     <a href="cv/Do_Xuan_Phong_CV_English.pdf" target="_blank" class="slot save-slot">
-                        <div class="label" data-i18n="save.slot1">Slot 1</div>
+                        <div class="label" data-i18n="save.slot1">Resume</div>
                         <div class="name">CV · English</div>
                         <div class="meta" data-i18n="save.meta">PDF · updated March 2026</div>
                     </a>
                     <a href="cv/Do_Xuan_Phong_CV_Vietnamese.pdf" target="_blank" class="slot save-slot">
-                        <div class="label" data-i18n="save.slot2">Slot 2</div>
+                        <div class="label" data-i18n="save.slot2">Resume</div>
                         <div class="name">CV · Tiếng Việt</div>
                         <div class="meta" data-i18n="save.meta">PDF · updated March 2026</div>
                     </a>
                     <a href="mailto:dxphong2000@gmail.com" class="slot save-slot new">
-                        <div class="label" data-i18n="save.new">New game</div>
+                        <div class="label" data-i18n="save.new">Contact</div>
                         <div class="name" data-i18n="save.email">Email me</div>
                         <div class="meta">dxphong2000@gmail.com</div>
                     </a>
