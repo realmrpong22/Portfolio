@@ -1973,3 +1973,17 @@ li::marker {
 .level-shot img {
   height: auto;
 }
+
+.monogram {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+}
+
+.portrait-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
