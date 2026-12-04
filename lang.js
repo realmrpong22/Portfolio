@@ -73,6 +73,8 @@
     'bw.did2': 'Thiết kế khoảng 200 level',
     'bw.did3': 'Thiết kế level curve cho giai đoạn onboarding (FTUE)',
     'bw.did4': 'Phối hợp với team UA thiết kế level cho playable ads',
+    'cb.did1': 'Thiết kế khoảng 200 level',
+    'cb.did2': 'Thiết kế level cho playable ads',
     'job1.when': 'Hiện tại · 6/2026 – nay',
     'job1.desc': 'Hơn 1.000 level trên 5 game đã phát hành. Điều chỉnh độ khó, cân bằng kinh tế và phân tích dữ liệu vận hành.',
     'job2.when': '5/2025 – 9/2025',
