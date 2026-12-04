@@ -1947,3 +1947,29 @@ li::marker {
 .pdec dd p + p {
   margin-top: 10px;
 }
+
+.legendary .art.art-img {
+  padding: 0;
+  overflow: hidden;
+}
+
+.legendary .art.art-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.media-pair {
+  display: grid;
+  gap: 14px;
+}
+
+.hero-bright .hero-image img {
+  filter: brightness(0.55);
+}
+
+.media img,
+.level-shot img {
+  height: auto;
+}

@@ -9,6 +9,7 @@
     <meta property="og:title" content="Embers of Aldmere">
     <meta property="og:description" content="Tactics RPG with living terrain. Design, balancing and meta progression breakdowns.">
     <meta property="og:url" content="https://realmrpong22.github.io/Portfolio/projects/embers-of-aldmere.html">
+    <meta property="og:image" content="https://realmrpong22.github.io/Portfolio/images/embers/cutin.webp">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%2310121A'/><rect x='2' y='2' width='12' height='12' fill='none' stroke='%23E8B44A' stroke-width='2'/><rect x='6' y='6' width='4' height='4' fill='%23E8B44A'/></svg>">
 
@@ -51,11 +52,13 @@
     <main class="project-page">
 
         <!-- HERO: swap the placeholder for <div class="hero-image"><img src="../images/embers/hero.webp" alt="..."></div> -->
-        <section class="project-hero hero-placeholder">
+        <section class="project-hero hero-bright">
+            <div class="hero-image">
+                <img src="../images/embers/cutin.webp" alt="Battle close-up: Elowen casts a green orb at an Ash Thrall skeleton across a grass field">
+            </div>
             <div class="hero-overlay">
                 <h1>Embers of Aldmere</h1>
                 <p>Tactics RPG + gacha • Unity 6</p>
-                <span class="hero-note">Hero screenshot: a Brazier fire mid-spread</span>
             </div>
         </section>
 
@@ -109,7 +112,10 @@
                         <div><dt>Evidence</dt><dd class="todo">[What playtesters did or said]</dd></div>
                         <div><dt>What I'd change</dt><dd class="todo">[ ]</dd></div>
                     </dl>
-                    <figure class="media-slot"><span>GIF: seal preview, then the seal firing</span></figure>
+                    <div class="media-pair">
+                        <figure class="media"><img src="../images/embers/sluice-preview.webp" alt="A hero stands on a blue Sluice seal; the three tiles of the channel are tinted blue as a preview" width="1200" height="675" loading="lazy"><figcaption>Before: the Sluice preview tints the tiles that will flood</figcaption></figure>
+                        <figure class="media"><img src="../images/embers/sluice-flooded.webp" alt="The same view after activating the Sluice: exactly those three tiles are now water" width="1200" height="675" loading="lazy"><figcaption>After: exactly those tiles flood</figcaption></figure>
+                    </div>
                 </div>
             </article>
 
@@ -162,7 +168,7 @@
                         <div><dt>Intended solutions</dt><dd class="todo">[ ]</dd></div>
                         <div><dt>Playtest</dt><dd class="todo">[What confused testers → change → result]</dd></div>
                     </dl>
-                    <figure class="media-slot"><span>Map overhead with seals and spawns marked</span></figure>
+                    <figure class="media"><img src="../images/embers/seal-map.webp" alt="Overhead view of the seal test map at turn 1: a river with a bridge, enemies on the far bank, heroes on the near bank, and seals glowing in their own colours" width="1200" height="675" loading="lazy"><figcaption>The seal test map: every seal type on one board, each glowing in its own colour</figcaption></figure>
                 </div>
             </article>
         </section>
@@ -194,7 +200,7 @@
                         <div><dt>Outlier found</dt><dd class="todo">[e.g. "Mira kills Bandits in 2 hits, everyone else needs 3" → kept or changed, and why]</dd></div>
                         <div><dt>Damage floor of 0</dt><dd class="todo">[Physical = ATK − DEF, magic = ATK − RES, minimum 0. Why 0 and not 1?]</dd></div>
                     </dl>
-                    <figure class="media-slot"><span>Screenshot: combat matrix, outlier highlighted</span></figure>
+                    <figure class="media"><img src="../images/embers/forecast.webp" alt="Combat forecast: Elowen deals 8 damage to Ash Thrall 1, HP 18 to 10, no counter" width="1200" height="675" loading="lazy"><figcaption>The forecast shows the exact result of every attack: damage, HP after, and whether a counter comes back</figcaption></figure>
                 </div>
             </article>
 
@@ -212,7 +218,7 @@
                         </dd></div>
                         <div><dt>Why</dt><dd class="todo">[What these profiles make the player do differently against each enemy]</dd></div>
                     </dl>
-                    <figure class="media-slot"><span>Screenshot: AI debug log, or danger zone overlay</span></figure>
+                    <figure class="media"><img src="../images/embers/danger-zone.webp" alt="The danger zone overlay tints every tile an enemy can reach next phase in red" width="1200" height="675" loading="lazy"><figcaption>The danger zone: every tile an enemy can attack next phase</figcaption></figure>
                 </div>
             </article>
 
@@ -255,7 +261,7 @@
                             <div><dt>Why these numbers</dt><dd class="todo">[ ]</dd></div>
                         </dl>
                     </div>
-                    <figure class="media-slot"><span>Chart: pulls needed per 5★ (from the simulation)</span></figure>
+                    <figure class="media"><img src="../images/embers/summon.webp" alt="The summon screen for the Heart of the Verdant banner: Elowen 5★, rates 2/18/80%, pity 12 of 80, pull costs 160 and 1600" width="1200" height="675" loading="lazy"><figcaption>The banner: rates, pity progress and costs are always on screen</figcaption></figure>
                 </div>
             </article>
 
@@ -290,7 +296,7 @@
                         <div><dt>The question</dt><dd class="todo">[How far does a free player get toward hard pity? Weeks or maps to Elowen]</dd></div>
                         <div><dt>Deeds as teaching</dt><dd class="todo">[e.g. "Firebreak: put out 10 burning tiles" teaches water beats fire]</dd></div>
                     </dl>
-                    <figure class="media-slot"><span>Screenshot: Deeds screen, or the economy sheet</span></figure>
+                    <figure class="media"><img src="../images/embers/deeds.webp" alt="The Deeds screen, Mastery tab: four completed deeds with their crystal rewards" width="1200" height="675" loading="lazy"><figcaption>Deeds: lifetime objectives that pay crystals</figcaption></figure>
                 </div>
             </article>
 
