@@ -36,16 +36,16 @@
 
     'embers.art': 'Ảnh chụp và GIF sắp ra mắt',
     'embers.tag': 'Nổi bật · Đang phát triển',
-    'embers.pitch': '[Giới thiệu ngắn 2 câu: người chơi làm gì và bài toán thiết kế mà game khám phá.]',
-    'embers.genre': 'Thể loại: RPG / Chiến thuật',
-    'embers.role': 'Vai trò: [Vai trò]',
-    'embers.engine': 'Engine: [Engine]',
+    'embers.pitch': 'Tactics RPG nơi chiến trường cũng là đối thủ: ấn chú thay đổi địa hình giữa trận, như lửa lan dần theo từng lượt. Chọn đội 3 tướng cho mỗi bản đồ từ tướng khởi đầu và gacha.',
+    'embers.genre': 'Thể loại: Tactics RPG có gacha',
+    'embers.role': 'Vai trò: Solo designer',
+    'embers.engine': 'Engine: Unity 6',
     'embers.status': 'Trạng thái: Đang phát triển',
     'embers.sheet': 'Bảng cân bằng · sắp có',
     'embers.video': 'Video · sắp có',
 
     'toa.kind': 'Chơi được · Game jam',
-    'toa.desc': 'Đánh boss theo lượt · Designer, nhóm 3 người · Boss tiến hóa sau mỗi lần bị đánh bại',
+    'toa.desc': 'Đánh boss theo lượt · Designer &amp; lập trình, nhóm 3 người · Boss tiến hóa sau mỗi lần bị đánh bại',
     'eotd.kind': 'Chơi được · Dự án cá nhân',
     'eotd.desc': 'Metroidvania · Designer &amp; lập trình · Thử thách giải đố giúp làm suy yếu boss',
     'rf.kind': 'Phân tích thiết kế',
@@ -101,7 +101,7 @@
     'save.sub': 'Sẵn sàng cho các vị trí game design về cân bằng, hệ thống và live ops.',
     'save.slot1': 'CV',
     'save.slot2': 'CV',
-    'save.meta': 'PDF · cập nhật 3/2026',
+    'save.meta': 'PDF · cập nhật 12/2026',
     'save.new': 'Liên hệ',
     'save.email': 'Gửi email'
   };
