@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://realmrpong22.github.io/Portfolio/projects/catdom-case-study.html">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%2310121A'/><rect x='2' y='2' width='12' height='12' fill='none' stroke='%23E8B44A' stroke-width='2'/><rect x='6' y='6' width='4' height='4' fill='%23E8B44A'/></svg>">
 
-    <link rel="stylesheet" href="../styles.css?v=4">
+    <link rel="stylesheet" href="../styles.css?v=5">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
         integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
@@ -64,7 +64,7 @@
                     <ul class="tldr">
                         <li><span class="tag-research" data-i18n="cs.4">Research</span><span data-i18n="cs.5">Broke down the first 100 levels of Block Out, a top-charting colour-sort puzzle.</span></li>
                         <li><span class="tag-change" data-i18n="cs.6">Change</span><span data-i18n="cs.7">Turned it into rules for Catdom's first 75 levels, and designed levels 31–40.</span></li>
-                        <li><span class="tag-result" data-i18n="cs.8">Result</span><span data-i18n="cs.9">A/B tested, inconclusive. Lesson: adapt a reference, don't copy it.</span></li>
+                        <li><span class="tag-result" data-i18n="cs.8">Result</span><span data-i18n="cs.9">A/B tested, and the results weren't conclusive. My takeaway: borrow the structure, but keep what makes your own game hard.</span></li>
                     </ul>
                 </div>
                 <div class="info-right">
@@ -87,7 +87,7 @@
                 </article>
                 <article class="finding">
                     <h3 data-i18n="cs.22">Linear solutions</h3>
-                    <p data-i18n="cs.23">Packed boards, one way through. Hard means more moves, not a hidden answer.</p>
+                    <p data-i18n="cs.23">Boards are packed and there's usually only one way through. Hard levels just ask for more moves in less time.</p>
                 </article>
                 <article class="finding">
                     <h3 data-i18n="cs.25">Ordered doors</h3>
@@ -269,26 +269,27 @@
 
             <!-- Level 34 -->
             <article class="bd-topic">
-                <h3 data-i18n="cs.100">Level 34 · Hard · a level in three phases</h3>
+                <h3 data-i18n="cs.100">Level 34 (Hard): my favourite</h3>
                 <div class="stages">
                     <figure><img src="../images/case/catdom-34-1.webp" alt="Level 34 at the start: two curtains, counting 2 and 6, cover the top of the board; only the bottom rows are playable" width="577" height="709" loading="lazy"><figcaption data-i18n="cs.101">1 · Start: only the bottom rows are open</figcaption></figure>
                     <figure><img src="../images/case/catdom-34-2.webp" alt="Level 34 mid-way: the left curtain has opened onto a tight cluster of cats; the right curtain now counts 4" width="565" height="705" loading="lazy"><figcaption data-i18n="cs.102">2 · The left curtain opens</figcaption></figure>
                     <figure><img src="../images/case/catdom-34-3.webp" alt="Level 34 late: both curtains open and the whole board is in play" width="589" height="706" loading="lazy"><figcaption data-i18n="cs.103">3 · The whole board is in play</figcaption></figure>
                 </div>
-                <dl class="pdec cols">
-                    <div><dt data-i18n="cs.104">How it works</dt><dd data-i18n="cs.105">Block Out's phases and ordered route, rebuilt with Catdom's curtains and numbered ice holes. Each clear counts them down.</dd></div>
-                    <div><dt data-i18n="cs.110">Why it's my favourite</dt><dd data-i18n="cs.111">It's properly hard, but the route stays readable: place the holes right in a small space to reveal the next part.</dd></div>
-                </dl>
+                <div class="prose">
+                    <p data-i18n="cs.120">This one is still my favourite. It starts with two curtains covering most of the board, so you only get the bottom few rows to work with. Every hole or box you clear knocks 1 off the counters, and the board opens up bit by bit: first the left side, then everything.</p>
+                    <p data-i18n="cs.121">The tricky part is that you're always working with a small piece of the board, but you still have to figure out where the holes need to go to clear it and reveal the next section. It's pretty difficult, and you can still see where you're headed the whole time. That's what I liked about Block Out's linear levels, and I wanted to get it into Catdom.</p>
+                </div>
             </article>
 
             <!-- Level 31 -->
             <article class="bd-topic">
-                <h3 data-i18n="cs.90">Level 31 · built as Normal, saved for a Hard slot</h3>
+                <h3 data-i18n="cs.90">Level 31: too hard for its slot</h3>
                 <div class="bd-grid">
-                    <dl class="pdec">
-                        <div><dt data-i18n="cs.91">What happened</dt><dd data-i18n="cs.92">Built as the block's warm-up, flagged as too hard for Normal: a packed board and a long chain of moves. I moved it to the backlog for a Hard slot instead of cutting it.</dd></div>
-                        <div><dt data-i18n="cs.95">What I took from it</dt><dd data-i18n="cs.96">Check a level against the standards before tagging it. A level that misses its slot can still be a good level somewhere else in the curve.</dd></div>
-                    </dl>
+                    <div class="prose">
+                        <p data-i18n="cs.122">Level 31 was supposed to be the warm-up for my block. In review it got flagged as too hard for a normal level, and looking back, that was fair: the board is packed, and with four numbered ice blocks and two ice holes, the moves you need are pretty complicated.</p>
+                        <p data-i18n="cs.123">I didn't want to throw it away though, because it's really fun to solve. You're basically squeezing blocks around a tight space. So it went into the backlog, to become a hard level somewhere further down the curve.</p>
+                        <p data-i18n="cs.124">What I learned: check a level against the difficulty standards before tagging it. A level that doesn't fit its slot can still be a good level somewhere else.</p>
+                    </div>
                     <figure class="media level-shot"><img src="../images/case/catdom-31.webp" alt="Level 31: a packed board with four numbered ice blocks, coloured holes, cats and numbered ice holes around the edge" width="784" height="940" loading="lazy"><figcaption data-i18n="cs.99">Level 31</figcaption></figure>
                 </div>
             </article>
@@ -319,18 +320,17 @@
         <section class="bd" id="outcome">
             <span class="bd-kicker">04</span>
             <h2 data-i18n="cs.112" class="section-title">Outcome and what I'd do differently</h2>
-            <article class="bd-topic">
-                <dl class="pdec">
-                    <div><dt data-i18n="cs.113">Outcome</dt><dd data-i18n="cs.114">A/B tested against the existing levels. The results weren't conclusive, and the variant wasn't adopted.</dd></div>
-                    <div><dt data-i18n="cs.115">What I'd do differently</dt><dd data-i18n="cs.116">Adapt, don't copy. The test version followed Block Out closely and moved the cats into boxes, which took away what makes Catdom hard. I'd keep Block Out's structure (rhythm, phases, ordered route) and put Catdom's bottleneck puzzles inside it.</dd></div>
-                </dl>
+            <article class="bd-topic prose">
+                <p data-i18n="cs.125">The new curve went into an A/B test against the existing levels. The results weren't conclusive, and in the end it wasn't adopted.</p>
+                <p data-i18n="cs.126">If it were up to me, I wouldn't follow Block Out so closely. In the test version, the cats on the board were moved into boxes, so only the holes were left to play with. That made Catdom play a lot like Block Out, but it also took away the thing that makes Catdom hard: finding the hidden bottleneck.</p>
+                <p data-i18n="cs.127">The two games just get their difficulty from different places. I'd keep Block Out's structure (the difficulty rhythm, the phases, the ordered route) and build Catdom's bottleneck puzzles inside it, then add counters like the curtains wherever a level needs to be harder.</p>
             </article>
         </section>
 
     </main>
 
-    <script src="../i18n/catdom-case-study.vi.js?v=4"></script>
-    <script src="../lang.js?v=4"></script>
+    <script src="../i18n/catdom-case-study.vi.js?v=5"></script>
+    <script src="../lang.js?v=5"></script>
 </body>
 
 </html>

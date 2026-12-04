@@ -2052,3 +2052,18 @@ li::marker {
   height: auto;
   border: 2px solid var(--line);
 }
+
+/* Case study: first-person paragraphs */
+.prose {
+  max-width: 760px;
+  color: var(--text-2);
+  line-height: 1.7;
+}
+
+.prose p {
+  margin: 0;
+}
+
+.prose p + p {
+  margin-top: 12px;
+}
